@@ -1,4 +1,12 @@
 {
+  "mysteries/teaching-jake-camcorder.html": {
+    "path": "assets/social/mystery-teaching-jake-camcorder-en.png",
+    "digest": "a7d1bf75b04d7fb6d43536d7b1a7776d21eb215972935f6a3f4d9a237d599205",
+    "sha256": "f7cdee8b30e2c9c8b5fe200a8c2f5d3ddb1c2dafc2cce9cd92e79cccd6f6a9f0",
+    "width": 1200,
+    "height": 630,
+    "lang": "en"
+  },
   "mysteries/lights-out-original-short.html": {
     "path": "assets/social/mystery-lights-out-original-short-en.png",
     "digest": "7ac18b51eea63e954d6ca632b30c62dca0fc0dca6d9c33e3b651a583f2146e3f",

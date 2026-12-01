@@ -1,5 +1,228 @@
 [
   {
+    "slug": "teaching-jake-camcorder",
+    "number": "007",
+    "displayCode": "TEACHING JAKE · JAN ’97",
+    "title": "Teaching Jake: The Home Video That Won't Stay the Same",
+    "shareTitle": "Teaching Jake: The Tape Keeps Changing",
+    "deck": "A father teaches his son to use a camcorder. Replaying the lesson makes it less familiar. Follow the original upload and examine how this short turns memory into dread.",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "checked": "2026-12-01",
+    "verdict": "Teaching Jake about the Camcorder, Jan '97 is an authored horror short published by Brian David Gilbert, whose description credits help from Karen Han. The linked upload dates to 2021. January 1997 belongs to its presentation; the reviewed records do not authenticate a recovered family tape or a dark-web origin.",
+    "video": {
+      "id": "RXZy8BbMz_U",
+      "title": "Teaching Jake about the Camcorder, Jan '97",
+      "creator": "brian david gilbert",
+      "publisherType": "Person",
+      "creatorUrl": "https://www.youtube.com/@briandavidgilbert",
+      "uploadDate": "2021-03-03",
+      "seconds": 575,
+      "contentNote": "Fictional family and memory horror, unsettling faces, sudden sounds, and distorted or flashing images. Its themes can evoke grief. The discussion includes spoilers. Playback is optional; use a comfortable volume."
+    },
+    "sources": [
+      {
+        "id": "upload",
+        "label": "Brian David Gilbert — Teaching Jake about the Camcorder, Jan '97",
+        "url": "https://www.youtube.com/watch?v=RXZy8BbMz_U",
+        "date": "2021-03-03",
+        "kind": "Original publisher upload and credits",
+        "note": "The reviewed 9:35 edition. Its description credits help from Karen Han. This publication date is distinct from the date in the title."
+      },
+      {
+        "id": "creator",
+        "label": "Brian David Gilbert — official videos portfolio",
+        "url": "https://www.briandavidgilbert.com/videos",
+        "checked": "2026-12-01",
+        "kind": "Undated creator-maintained portfolio",
+        "note": "Describes his independently produced comedy and horror shorts and includes the same video ID. The date shown is our access date."
+      },
+      {
+        "id": "review",
+        "label": "Sketching Details — Teaching Jake review",
+        "url": "https://www.sketchingdetails.com/teaching-jake-review/",
+        "date": "2021-03-05",
+        "kind": "Contemporary independent criticism",
+        "note": "A review describing the repeated home-video lesson and the surrounding playback frame. Its readings are criticism, not statements of creator intent."
+      },
+      {
+        "id": "feature",
+        "label": "Neon Splatter — Rob Dean's Afternoon Delights selection",
+        "url": "https://www.neonsplatter.com/afternoon-delights/teaching-jake-about-the-camcorder-jan-1997",
+        "date": "2021-05-13",
+        "kind": "Independent short-film coverage",
+        "note": "Discusses the film through love, loss, and altered reality. The page's publication metadata establishes May 13, 2021; these themes are the critic's framing."
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "The linked upload belongs to the named creator's work",
+        "status": "Documented publication trail",
+        "detail": "Gilbert's portfolio includes the same video ID, and the original YouTube upload appears on his named channel.",
+        "sources": [
+          "upload",
+          "creator"
+        ]
+      },
+      {
+        "claim": "January 1997 is the YouTube publication date",
+        "status": "Incorrect for this edition",
+        "detail": "The linked upload is dated March 3, 2021. The earlier date appears in the title.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "Karen Han's help is credited by the publisher",
+        "status": "Documented credit",
+        "detail": "The upload description names Han. That wording alone does not specify every task she performed.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "Replays and the surrounding television frame are part of the premise",
+        "status": "Described in contemporary criticism",
+        "detail": "The March 2021 review discusses changes on replay and the visible playback setting.",
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "claim": "A grief reading is the one explanation confirmed by the makers",
+        "status": "Not established",
+        "detail": "Neon Splatter discusses love and loss. A critic's interpretation does not establish an exclusive author-approved solution.",
+        "sources": [
+          "feature"
+        ]
+      },
+      {
+        "claim": "The short is a verified recovered tape or onion-site leak",
+        "status": "Not established",
+        "detail": "The reviewed records identify a public creative work and its reception. They do not establish either proposed provenance.",
+        "sources": [
+          "upload",
+          "creator",
+          "review"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2021-03-03",
+        "label": "The reviewed upload is published",
+        "text": "Gilbert publishes the 9:35 edition embedded in this file.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "date": "2021-03-05",
+        "label": "An early review examines the replay device",
+        "text": "Sketching Details publishes its independent response to the short.",
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "date": "2021-05-13",
+        "label": "Further coverage foregrounds love and loss",
+        "text": "Rob Dean features the short in Neon Splatter's Afternoon Delights column.",
+        "sources": [
+          "feature"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "a-lesson-on-repeat",
+        "title": "A lesson becomes less familiar when it repeats",
+        "paragraphs": [
+          "A father teaches Jake to use a camcorder. The domestic lesson becomes a recording that someone watches repeatedly, with small changes making the return increasingly unsettling. The contemporary Sketching Details review identifies both the home movie and the act of replaying it. That gives this file a useful starting distinction: the film presents a recorded moment and a separate encounter with that recording.",
+          "Our reading begins with the comfort promised by repetition. A familiar recording seems to offer a fixed place to return to. When details become unstable, that comfort changes into work: the viewer must decide what was different, whether it mattered, and whether the previous version is still remembered accurately. The short makes a quiet family moment carry the pressure of an investigation without turning it into a documented real-life case."
+        ],
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "id": "follow-the-publisher",
+        "title": "A public creator record sits outside the fiction",
+        "paragraphs": [
+          "Brian David Gilbert's own videos page describes independently produced shorts spanning comedy and horror and includes the upload used here. The original YouTube description also credits help from Karen Han. Those records identify a creative context. We preserve the publisher's wording about that help rather than assigning production roles the credit does not specify.",
+          "This boundary is useful because a work can imitate a personal object while having a straightforward publication trail. The impression of entering someone's private memory belongs to the experience of the film. The named channel and portfolio belong to the record we can check. Keeping both visible lets us take the emotional effect seriously while treating the supposedly recovered object as part of an authored presentation."
+        ],
+        "sources": [
+          "upload",
+          "creator"
+        ]
+      },
+      {
+        "id": "two-dates-two-jobs",
+        "title": "January 1997 and March 2021 do different jobs",
+        "paragraphs": [
+          "The title places the camcorder lesson in January 1997. The publication record for this particular YouTube edition is March 3, 2021, and the player runs 9:35. The dates answer different questions. One helps frame the object we are invited to imagine; the other identifies when this public upload appeared. Neither should silently replace the other.",
+          "A date attached to an apparent home movie can encourage us to supply a whole history: a household, a shelf of tapes, years of distance, and a reason someone might return to the recording. Those associations make an effective storytelling frame. Authenticating an actual historical recording would require a separate provenance trail. Our file identifies the edition and leaves that imagined history inside the work."
+        ],
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "id": "memory-as-a-viewing-tool",
+        "title": "Repetition makes your memory part of the mechanism",
+        "interpretation": true,
+        "paragraphs": [
+          "A viewer comparing two versions has to preserve a mental copy of the first. That makes attention itself part of the experience. Once you start looking for differences, every apparently unchanged detail also demands a judgment. Did it really stay the same, or were you concentrating on something else? Our interpretation is that the short uses this effort to make a familiar scene increasingly difficult to trust.",
+          "Consider the difference between finding a new clue in a fixed image and suspecting that the image has changed. The first promises progress through closer inspection. The second can make inspection feel responsible for further uncertainty. A replay offers another chance to understand, but it also asks you to remember one more version. That is a useful source of dread even before a viewer chooses a supernatural explanation for the changes."
+        ],
+        "sources": []
+      },
+      {
+        "id": "the-room-around-the-picture",
+        "title": "The room around the picture is another frame",
+        "interpretation": true,
+        "paragraphs": [
+          "Sketching Details calls attention to the visible television, playback equipment, surrounding room, and hand operating the recording. We read that outer frame as a second source of uncertainty. It places an act of watching inside the film, so the audience is interpreting a scene while also thinking about someone else returning to it.",
+          "This creates two places to direct attention. You can search the home movie for a changed detail, or consider what the surrounding presentation tells you about the person watching. Neither viewpoint gives complete access to the other. Try noticing when your attention crosses that boundary. Does the outer frame still feel like a secure observation point, or has looking into the recording changed how you understand the room around it? This is our reading of the structure, rather than a claim about a real viewer or household."
+        ],
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "id": "warmth-and-loss",
+        "title": "Why warmth can make the unease stronger",
+        "paragraphs": [
+          "Rob Dean's Neon Splatter selection describes the short through love, loss, and warped reality. That is an independent critic's framing. It offers a productive route into the film without establishing what Gilbert and Han privately intended or declaring that every unresolved detail has a single emotional translation.",
+          "Our interpretation is that a reassuring exchange can give a disturbing change more weight. An observer might return to a recording because it preserves a voice, a gesture, or a relationship. Under that reading, replay is an attempt to stay close to something valued, even as the experience becomes harder to control. Another viewer may emphasize the intrusion of something unfamiliar into a domestic record. These readings can be compared through particular details without diagnosing a character or inventing a real bereavement behind the production."
+        ],
+        "sources": [
+          "feature"
+        ]
+      },
+      {
+        "id": "an-ending-without-an-answer-key",
+        "title": "Reading the ending without closing every gap",
+        "interpretation": true,
+        "paragraphs": [
+          "One way to approach the ending is through the desire to return. If replay promises access to a valued moment, a disturbing variation creates a dilemma: stop watching and lose that access, or continue and accept the possibility of further change. This is a proposed reading of the premise, not a factual account of who is watching or why.",
+          "A different approach treats the recording as a boundary between familiar and unfamiliar presences. Ask which details support an emotional reading, which suggest an external intrusion, and which could serve both. The most useful ending discussion may preserve that overlap. A named creator and a traceable upload settle the publication question. They do not make every question raised by the fictional recording answerable, and they do not turn a persuasive interpretation into a statement from its makers."
+        ],
+        "sources": []
+      },
+      {
+        "id": "a-replay-notebook",
+        "title": "Build a replay notebook with an uncertainty column",
+        "paragraphs": [
+          "If you choose a second viewing, divide a page into four headings: first version, later version, interpretation, and uncertain. Describe a change before giving it a meaning. If you cannot remember the earlier detail confidently, place it under uncertain. That category prevents an imperfect recollection from becoming an invented clue, and it keeps the exercise focused on the work rather than on winning a theory contest.",
+          "Then return to the source records. The original upload identifies the edition; the portfolio connects it to the creator; the reviews show how other viewers described their encounters. Compare your own reading with them while keeping their functions distinct. The related files below offer two other experiments in attention: a light switch that seems to establish a rule, and a painting that challenges the person trying to understand it."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  {
     "slug": "lights-out-original-short",
     "number": "006",
     "displayCode": "LIGHTS OUT · THE HALLWAY",

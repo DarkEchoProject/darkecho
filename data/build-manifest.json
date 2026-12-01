@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01.1",
+  "version": "2026-12-01.2",
   "catalogUpdated": "2026-11-22",
   "generated": [
     {
@@ -69,6 +69,11 @@
     },
     {
       "path": "mysteries.html",
+      "index": true,
+      "modified": "2026-12-01"
+    },
+    {
+      "path": "mysteries/teaching-jake-camcorder.html",
       "index": true,
       "modified": "2026-12-01"
     },
