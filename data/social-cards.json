@@ -1,4 +1,12 @@
 {
+  "mysteries/lights-out-original-short.html": {
+    "path": "assets/social/mystery-lights-out-original-short-en.png",
+    "digest": "7ac18b51eea63e954d6ca632b30c62dca0fc0dca6d9c33e3b651a583f2146e3f",
+    "sha256": "8d26f3a17fa266310106d2fbf6f08c34801b0275f45efa8db06491ccab3c924a",
+    "width": 1200,
+    "height": 630,
+    "lang": "en"
+  },
   "mysteries/portrait-of-god.html": {
     "path": "assets/social/mystery-portrait-of-god-en.png",
     "digest": "8019802d5d8a5169360c39c160b49936488a2f60407ae76863cd6d2a6c97ed3a",

@@ -1,11 +1,11 @@
 {
-  "version": "2026-11-28.1",
+  "version": "2026-12-01.1",
   "catalogUpdated": "2026-11-22",
   "generated": [
     {
       "path": "index.html",
       "index": true,
-      "modified": "2026-11-28"
+      "modified": "2026-12-01"
     },
     {
       "path": "more-videos.html",
@@ -70,7 +70,12 @@
     {
       "path": "mysteries.html",
       "index": true,
-      "modified": "2026-11-28"
+      "modified": "2026-12-01"
+    },
+    {
+      "path": "mysteries/lights-out-original-short.html",
+      "index": true,
+      "modified": "2026-12-01"
     },
     {
       "path": "mysteries/portrait-of-god.html",

@@ -1,5 +1,229 @@
 [
   {
+    "slug": "lights-out-original-short",
+    "number": "006",
+    "displayCode": "LIGHTS OUT · THE HALLWAY",
+    "title": "Lights Out: Why One Light Switch Makes the Dark Feel Unsafe",
+    "shareTitle": "Lights Out: One Switch, One Rule",
+    "deck": "A figure appears in a dark hallway and vanishes with the light. Trace the original Lights Out short, its makers, and the unsettling rule its audience learns.",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "checked": "2026-12-01",
+    "verdict": "Lights Out is an authored horror short by David F. Sandberg and Lotta Losten, published through Sandberg's ponysmasher channel. The creator records and interviews establish a production, not an authenticated haunting or a verified dark-web release. The short and the later feature have distinct story rules.",
+    "video": {
+      "id": "FUQhNGEu2KA",
+      "title": "Lights Out - Who's There Film Challenge (2013)",
+      "creator": "ponysmasher",
+      "publisherType": "Person",
+      "creatorUrl": "https://www.youtube.com/@ponysmasher",
+      "uploadDate": "2013-12-29",
+      "seconds": 162,
+      "contentNote": "Fictional supernatural horror, a frightening face, jump scares, sudden loud sounds, and repeated changes between light and darkness. Ending spoilers follow. Playback is optional; start at a comfortable volume."
+    },
+    "sources": [
+      {
+        "id": "upload",
+        "label": "ponysmasher — Lights Out - Who's There Film Challenge (2013)",
+        "url": "https://www.youtube.com/watch?v=FUQhNGEu2KA",
+        "date": "2013-12-29",
+        "kind": "Original publisher upload",
+        "note": "The reviewed 2:42 edition. The full YouTube publication timestamp is December 29 at 17:11:24, UTC−08:00; that instant falls on December 30 in Sweden."
+      },
+      {
+        "id": "identity",
+        "label": "David F. Sandberg — official website",
+        "url": "https://dauid.com/",
+        "checked": "2026-12-01",
+        "kind": "Undated creator identity and channel links",
+        "note": "Sandberg identifies himself as ponysmasher and links to his YouTube channel. The displayed date is our access date."
+      },
+      {
+        "id": "creator",
+        "label": "David F. Sandberg — autobiographical production account",
+        "url": "https://sandberganimation.com/about",
+        "checked": "2026-12-01",
+        "kind": "Undated first-person creator account",
+        "note": "Identifies Lights Out as a collaboration with Lotta Losten for the Bloody Cuts challenge, followed by a later feature adaptation."
+      },
+      {
+        "id": "duo",
+        "label": "Dread Central — Ted Hentschke interviews Sandberg and Losten",
+        "url": "https://www.dreadcentral.com/editorials/158543/wondercon-2016-lights-discussion-dynamic-duo-david-f-sandberg-lotta-losten/",
+        "date": "2016-03-28",
+        "kind": "Direct creator interview at WonderCon",
+        "note": "Losten discusses character motivation and their complementary approaches. Much of the interview concerns the 2016 feature; we keep that context separate."
+      },
+      {
+        "id": "rules",
+        "label": "/Film — Jack Giroux interviews David F. Sandberg",
+        "url": "https://www.slashfilm.com/545568/lights-out-david-f-sandberg-interview/",
+        "date": "2016-07-26",
+        "kind": "Direct filmmaker interview",
+        "note": "Sandberg distinguishes the original short's open backstory and flexible light rule from the more defined rules developed for the feature."
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "ponysmasher is connected to the named filmmaker",
+        "status": "Documented attribution",
+        "detail": "Sandberg's official website identifies that alias and links to his channel. The embedded upload comes from that publisher.",
+        "sources": [
+          "identity",
+          "upload"
+        ]
+      },
+      {
+        "claim": "The short was made for a film challenge",
+        "status": "Creator account",
+        "detail": "Sandberg's autobiographical page identifies the Bloody Cuts competition and his collaboration with Losten.",
+        "sources": [
+          "creator"
+        ]
+      },
+      {
+        "claim": "The upload date proves a December 29 shoot",
+        "status": "Not established",
+        "detail": "The timestamp dates this YouTube publication. It does not supply a filming date.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "Every rule from the feature was already fixed in the short",
+        "status": "Contradicted by the maker's account",
+        "detail": "Sandberg says the short had no developed backstory and allowed an appearance in light; the feature required stricter rules.",
+        "sources": [
+          "rules"
+        ]
+      },
+      {
+        "claim": "The footage authenticates a real haunting or dark-web leak",
+        "status": "Not established",
+        "detail": "The reviewed records identify a creative project and its public distribution, not an independently verified incident or an original onion-site release.",
+        "sources": [
+          "upload",
+          "creator",
+          "duo"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2013-12-29",
+        "label": "The reviewed YouTube edition is published",
+        "text": "The linked upload carries this date in YouTube's timestamp, expressed at UTC−08:00. This is a publication milestone.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "date": "2016-03-28",
+        "label": "Both makers discuss their work",
+        "text": "Dread Central publishes its WonderCon conversation with Sandberg and Losten during the feature's promotion.",
+        "sources": [
+          "duo"
+        ]
+      },
+      {
+        "date": "2016-07-26",
+        "label": "Sandberg distinguishes the two versions' rules",
+        "text": "/Film publishes an interview discussing the short and the choices made while expanding it.",
+        "sources": [
+          "rules"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "the-switch-test",
+        "title": "A hallway becomes an experiment",
+        "paragraphs": [
+          "A woman switches off a hallway light and sees a figure. With the light on, the space appears empty. That small reversal gives the viewer a question that can be tested immediately: what changes when the switch changes? The short makes an ordinary action unusually consequential before offering an explanation for what occupies the darkness.",
+          "The appeal of this setup is its clarity. You can understand the problem without a map, a dossier, or a speech about the supernatural. Our reading is that the repeated test recruits the audience into the discovery. Each return to the hallway invites a comparison with the last view. We begin predicting a result while watching someone decide whether it is safe to trust that prediction."
+        ],
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "id": "the-makers-and-the-record",
+        "title": "Follow the alias to the people who made it",
+        "paragraphs": [
+          "Sandberg's official website explicitly connects his name to ponysmasher. His autobiographical account identifies Lights Out as a collaboration with Lotta Losten for the Bloody Cuts horror challenge. Together, those pages provide a traceable connection between the channel, the filmmaker, and the short. Their access dates are shown below because the pages do not supply a publication date.",
+          "The linked YouTube edition is 2:42 long. Its full publication timestamp uses UTC−08:00 on December 29, 2013; in Sweden, the same instant is already December 30. That explains a possible one-day difference in date labels without requiring a different release. It also illustrates a useful limit: an upload timestamp identifies a publication record, while a filming date or an earlier showing needs its own evidence."
+        ],
+        "sources": [
+          "identity",
+          "creator",
+          "upload"
+        ]
+      },
+      {
+        "id": "why-the-person-matters",
+        "title": "The person at the switch gives the test its stakes",
+        "paragraphs": [
+          "In Ted Hentschke's WonderCon interview, Losten describes an interest in character motivation and psychological tension, alongside Sandberg's approach to horror. Her comments concern their creative collaboration and the feature being promoted. They offer a useful perspective on performance without supplying a hidden biography for the woman in the original short.",
+          "Our reading of the short starts with a modest question: what would count as enough reassurance to continue an ordinary bedtime routine? A glance, a repeated check, or a small attempt to control the surroundings can communicate a decision without explaining it aloud. When a performer makes those decisions readable, the audience gains something more specific than an anonymous figure in peril. We can follow an effort to reason through a frightening situation, even as the available information becomes less reassuring."
+        ],
+        "sources": [
+          "duo"
+        ]
+      },
+      {
+        "id": "an-audience-learns-a-rule",
+        "title": "Repetition teaches the audience what to expect",
+        "interpretation": true,
+        "paragraphs": [
+          "The opening works like a very short lesson in conditional thinking. Change the light; compare the view. Once a viewer anticipates the next result, the film can create tension before revealing anything new. The interval between an action and its result becomes charged because we have begun doing the same mental work as the character.",
+          "This is our interpretation of the scare's construction. A repeated action need not be redundant: it can establish a pattern, confirm that the pattern matters, and then make us anxious about whether it will hold. Imagine the scene with the repetition removed. We would still have an unsettling image, but less time to form an expectation about how it behaves. The familiar switch becomes memorable because it seems to offer a manageable response to an impossible problem."
+        ],
+        "sources": []
+      },
+      {
+        "id": "short-and-feature",
+        "title": "The feature is not an answer key for every detail",
+        "paragraphs": [
+          "In Jack Giroux's /Film interview, Sandberg says they had no developed backstory when they made the short. He also acknowledges that its figure appears in light, while the feature needed firmer rules. Those distinctions matter when a later explanation is used to judge an earlier film. The maker describes a concept being expanded, rather than a fully specified mythology being revealed.",
+          "A useful comparison therefore begins by identifying the version. Ask whether an explanation comes from the short, from the later screenplay, or from a creator discussing the adaptation. This keeps a productive question open: what does the smaller work accomplish with the information it actually supplies? You can appreciate how a feature develops a premise while letting the original retain the uncertainty that makes its brief encounter effective."
+        ],
+        "sources": [
+          "rules"
+        ]
+      },
+      {
+        "id": "a-room-changes-meaning",
+        "title": "The darkness changes the meaning of an ordinary room",
+        "interpretation": true,
+        "paragraphs": [
+          "Light normally helps us identify what a room contains. The opening reverses that reassurance by making darkness informative: it reveals the shape that illumination removes. Our reading is that this traps the observer between two imperfect choices. One view makes the space legible in a familiar way; the other makes the apparent threat visible. Neither gives a complete account of what is happening.",
+          "This is also why the setting needs so little decoration. Consider how easily an everyday interior can carry expectations about privacy, routine, and control. A switch is supposed to help its user manage that interior. Once the result becomes uncertain, an object designed to simplify life becomes another decision to worry about. The film's small scale gives that reversal room to register, without requiring the audience to learn the geography of a larger haunted world."
+        ],
+        "sources": []
+      },
+      {
+        "id": "the-ending-and-the-rule",
+        "title": "Reading the ending: a learned pattern can remain provisional",
+        "interpretation": true,
+        "paragraphs": [
+          "Sandberg's comment about the short allowing an appearance in light gives us a reason to resist turning its opening pattern into an inviolable law. Our interpretation is that the audience learns a practical expectation before it acquires a complete explanation. The ending can disturb that expectation without documenting a logical system that governs every possible encounter.",
+          "There are two useful questions to carry into a repeat viewing. First, what does the character believe will help? Second, what has the film actually guaranteed? The distance between those questions is where much of the tension lives. You can read the final movement as a collapse of reassurance while leaving the figure's full nature unresolved. This is a critical reading of the short, rather than a creator-confirmed explanation of its fictional world."
+        ],
+        "sources": [
+          "rules"
+        ]
+      },
+      {
+        "id": "a-repeat-viewing-notebook",
+        "title": "A three-column notebook for a second viewing",
+        "paragraphs": [
+          "If you revisit the short, make three columns: action, visible result, and assumption. Record a change in lighting as an action. Describe what the image makes available as the result. Put your explanation of why it happened in the final column. This can reveal the moment when you began treating an observed pattern as a promise of safety.",
+          "Then compare your notes with the evidence table above. The production trail answers who made the work and which upload is embedded. The interviews clarify the makers' accounts of their choices. Your remaining interpretations belong beside the details that prompted them. Continue with the related files to compare a painting that challenges its observer and a navigation voice that challenges its passenger. Each gives an everyday source of reassurance a disturbing new job."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  {
     "slug": "portrait-of-god",
     "number": "005",
     "displayCode": "PORTRAIT · THE UNSEEN FIGURE",
