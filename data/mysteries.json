@@ -1,5 +1,212 @@
 [
   {
+    "slug": "dining-room-there-is-nothing",
+    "number": "008",
+    "displayCode": "DINING ROOM · THE LOOP",
+    "title": "Dining Room or There Is Nothing: Why the Loop Has No Exit",
+    "shareTitle": "Dining Room: The Loop Has No Exit",
+    "deck": "A woman at a table, a voice that becomes clear, and an ending that returns you to the start. Trace David B. Earle's short and examine why solving its sound does not end its unease.",
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "checked": "2026-12-03",
+    "verdict": "Dining Room or There is Nothing is an authored short by David B. Earle. His website explains its reversible structure and philosophical premise. The reviewed sources do not establish a real death, evidence about an afterlife, or a dark-web origin.",
+    "video": {
+      "id": "ns1SGo3WCF4",
+      "title": "Dining Room or There is Nothing",
+      "creator": "david earle",
+      "publisherType": "Person",
+      "creatorUrl": "https://www.youtube.com/@davidbearle",
+      "uploadDate": "2006-04-03",
+      "seconds": 68,
+      "contentNote": "Fictional surreal horror, an unsettling face, fire imagery, a sudden head impact against a bowl, and abrasive sound. Themes concern death and an afterlife. The discussion includes spoilers. Playback is optional; start at a comfortable volume."
+    },
+    "sources": [
+      {
+        "id": "upload",
+        "label": "David Earle — Dining Room or There is Nothing",
+        "url": "https://www.youtube.com/watch?v=ns1SGo3WCF4",
+        "date": "2006-04-03",
+        "kind": "Original publisher upload",
+        "note": "The creator's linked edition. Current YouTube player metadata reports 68 seconds; the description calls it a one-minute looped film."
+      },
+      {
+        "id": "maker",
+        "label": "David B. Earle — Nothing",
+        "url": "https://www.davidbearle.com/nothing",
+        "checked": "2026-12-03",
+        "kind": "Undated first-person filmmaker statement",
+        "note": "Embeds the same video ID and explains the reversal and intended paradox. Its publication date is not stated; the date shown is our access date."
+      },
+      {
+        "id": "review",
+        "label": "Brett Milam — (Very) Short Film Review: Dining Room or There is Nothing",
+        "url": "https://brettmilam.com/2020/08/15/dining-room-or-there-is-nothing/",
+        "date": "2020-08-15",
+        "kind": "Independent criticism",
+        "note": "A dated review describing the scene and its effect, then considering Earle's statement. The review's speculative readings are not production evidence."
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "The embedded copy has a traceable creator",
+        "status": "Documented publication trail",
+        "detail": "Earle's official page embeds the same video ID used by the david earle channel and by this file.",
+        "sources": [
+          "upload",
+          "maker"
+        ]
+      },
+      {
+        "claim": "The reviewed YouTube edition dates to April 2006",
+        "status": "Documented upload date",
+        "detail": "The player record dates this upload to April 3, 2006. This does not establish the film's first screening or original completion date.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "The current upload is exactly 60 seconds long",
+        "status": "Approximate description, different player duration",
+        "detail": "YouTube reports 68 seconds. The upload describes a one-minute film, while Milam's review refers to 67 seconds; we retain the current player value without inferring an edit.",
+        "sources": [
+          "upload",
+          "review"
+        ]
+      },
+      {
+        "claim": "The reversal has a stated artistic purpose",
+        "status": "Filmmaker's account",
+        "detail": "Earle describes a looping form and an intended paradox concerning life, death, and the denial of an existence beyond them.",
+        "sources": [
+          "maker"
+        ]
+      },
+      {
+        "claim": "A hell interpretation is an independently verified setting",
+        "status": "Critical speculation",
+        "detail": "Milam considers that possibility while discussing his response. A reviewer's question does not authenticate a location or settle the fiction.",
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "claim": "The film documents a real death or a dark-web discovery",
+        "status": "Not established",
+        "detail": "The records identify a public creative work. They supply neither a real incident record nor a dated original onion-site publication.",
+        "sources": [
+          "upload",
+          "maker",
+          "review"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2006-04-03",
+        "label": "The reviewed YouTube edition appears",
+        "text": "The publisher uploads the copy embedded in this file. Earlier production or circulation would need its own dated record.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "date": "2020-08-15",
+        "label": "An independent review revisits the short",
+        "text": "Brett Milam publishes his response and discusses the filmmaker's explanation.",
+        "sources": [
+          "review"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "a-place-at-the-table",
+        "title": "A dining room that offers no comfort",
+        "paragraphs": [
+          "A pale woman sits at a dining table with a spoon. Fire appears behind her; speech is initially difficult to understand. Her head drops into a bowl, and the movement later reverses. Brett Milam's review describes these details and the unsettling sound. That is the modest scene at the center of a film whose reputation can make a first viewing feel loaded with expectations.",
+          "Begin with the everyday arrangement. A table usually suggests an activity we can recognize and a position we could occupy. Here, that familiarity offers very little guidance about what to expect next. The scene becomes disturbing without needing the scale of a catastrophe or the explanation of a monster. Our analysis starts with that frustrated familiarity, then asks how the film's structure keeps it unresolved."
+        ],
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "id": "the-edition-we-can-check",
+        "title": "Follow this edition back to its maker",
+        "paragraphs": [
+          "The upload belongs to the david earle channel, and Earle's own Nothing page embeds the identical video ID. The YouTube publication date is April 3, 2006. Those connected records give us a clear starting point. They identify a published creative work without requiring a story about an anonymous disc, an intercepted broadcast, or a hidden server.",
+          "Duration needs a small qualification. Current player metadata gives 68 seconds, or 1:08; the description uses one minute, and the 2020 review says 67 seconds. We use the current value for this edition. The difference alone cannot establish that anything was changed. Likewise, an upload timestamp identifies this publication, while an exact production date would need another record."
+        ],
+        "sources": [
+          "upload",
+          "maker",
+          "review"
+        ]
+      },
+      {
+        "id": "what-earle-explains",
+        "title": "What the filmmaker actually explains",
+        "paragraphs": [
+          "Earle says the film and sound reverse midway, with speech becoming intelligible through that reversal. He describes a loop without a definite beginning or end and connects it to a paradox about proving the absence of an existence beyond life. This is his explanation of an artistic intention, rather than empirical evidence about death.",
+          "That explanation answers a practical question about the design while leaving a viewing experience to discuss. Knowing the operation can redirect attention: instead of searching for a hidden translation, we can consider what changes when comprehensible words arrive. A maker's statement gives an important point of reference. Our critical readings below examine the effect of that design rather than presenting additional meanings as facts supplied by Earle."
+        ],
+        "sources": [
+          "maker"
+        ]
+      },
+      {
+        "id": "a-clear-voice-an-unclear-answer",
+        "title": "Understanding the voice does not settle the scene",
+        "interpretation": true,
+        "paragraphs": [
+          "A puzzle often promises relief when an unreadable message becomes readable. Our reading is that this short complicates that promise. Intelligibility is a change in access: we can understand an utterance. Trust is a different question. What makes the speaker reliable? What would the statement explain about everything around her? Solving an audio operation cannot automatically answer either question.",
+          "This distinction can make a brief sentence feel heavier than a long speech. It offers an answer while leaving its authority uncertain. Try separating the moment you recognize the words from the moment you decide what they mean. The interval between those decisions is useful territory for horror: the viewer has gained information without necessarily gaining a secure explanation. This is our reading, not a claim about an actual witness."
+        ],
+        "sources": []
+      },
+      {
+        "id": "the-viewers-place",
+        "title": "The table gives the viewer an uncomfortable position",
+        "interpretation": true,
+        "paragraphs": [
+          "Consider the table as a line between two positions. One is occupied by the person on screen; the other is implied by the act of looking toward her. A dining arrangement can therefore suggest company while the presentation withholds the ordinary exchange that would make company reassuring. We read the discomfort as a relationship the image invites us to imagine, rather than a hidden fact about who else is in the room.",
+          "On another viewing, notice your own expectation of response. Are you waiting for the woman to acknowledge the camera, explain her situation, or return to an ordinary action? Each expectation supplies a small piece of normality the film does not owe you. The room becomes more effective when you notice how much of its apparent familiarity you brought with you. No theory about a literal supernatural location is needed for that experiment."
+        ],
+        "sources": []
+      },
+      {
+        "id": "the-loop-and-the-ending",
+        "title": "A reversible image leaves an irreversible question",
+        "interpretation": true,
+        "paragraphs": [
+          "A conventional ending can place danger safely in the past. A loop makes that temporal comfort harder to find. If the final state invites a return to the first, there is no obvious later moment from which to look back. Our interpretation is that this denies the viewer an easy sense of having passed through the event and reached the other side.",
+          "Reversing a recorded action can restore an earlier image, but it cannot erase what the viewer now remembers. The next approach carries knowledge of the previous one. That difference between the picture returning and attention moving forward gives repetition its pressure. A second viewing need not contain a new clue to feel different. You are comparing what you see with what you already anticipate, and the remembered ending can become part of the beginning."
+        ],
+        "sources": []
+      },
+      {
+        "id": "a-review-is-a-response",
+        "title": "What an independent response can and cannot confirm",
+        "paragraphs": [
+          "Milam's August 15, 2020 review considers a hell reading and asks questions about the film's paradox. Those are a critic's responses. His dated page is useful as a record of reception, but the interpretation does not become a verified setting because someone found it persuasive. We keep his response separate from the maker's account and from our own analysis.",
+          "That separation also makes disagreement more useful. You might find the piece frightening, theatrical, darkly funny, or emotionally distant. An account of your response becomes stronger when it identifies what prompted it. A sound, an arrangement, or a reversal can support a reading without forcing every viewer to experience the same thing. There is room for disagreement about the effect while keeping the publication facts stable."
+        ],
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "id": "watching-with-a-question",
+        "title": "Watch for a change in certainty",
+        "paragraphs": [
+          "If you choose to play the short, use the publisher's player above and read the viewing note first. Ask one question on the first pass: when did you feel you understood what was happening? On a second pass, ask what produced that confidence. Was it a recognizable action, clearer speech, or simply knowing what would happen next?",
+          "Keep the answers beside the evidence table. Understanding a formal device, interpreting an image, and authenticating a real event are different tasks. This file gives a source trail for the first two and does not turn the work into the third. Continue with Teaching Jake for another way repetition unsettles a recording, or Lights Out for a short built around an apparently simple visual rule; both are linked below."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  {
     "slug": "teaching-jake-camcorder",
     "number": "007",
     "displayCode": "TEACHING JAKE · JAN ’97",

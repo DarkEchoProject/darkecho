@@ -1,4 +1,12 @@
 {
+  "mysteries/dining-room-there-is-nothing.html": {
+    "path": "assets/social/mystery-dining-room-there-is-nothing-en.png",
+    "digest": "e6c73d7ff6b62af19938b8ec4ec46230d2e58feac2829c59df3e17570d8f28d1",
+    "sha256": "d36a3620ce06c8bf4c60c1c132fe2736defc8b06e06dc6904a7b786e82144477",
+    "width": 1200,
+    "height": 630,
+    "lang": "en"
+  },
   "mysteries/teaching-jake-camcorder.html": {
     "path": "assets/social/mystery-teaching-jake-camcorder-en.png",
     "digest": "a7d1bf75b04d7fb6d43536d7b1a7776d21eb215972935f6a3f4d9a237d599205",
