@@ -1,5 +1,252 @@
 [
   {
+    "slug": "petscop-first-recording",
+    "number": "009",
+    "displayCode": "PETSCOP · FIRST RECORDING",
+    "title": "Petscop: The Lost Game That Was Built to Be Watched",
+    "shareTitle": "Petscop: The Game Behind the Recording",
+    "deck": "A familiar game, an unfamiliar instruction, and a recording you cannot take control of. Follow the first Petscop upload and the creator interviews behind its convincing lost-game fiction.",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "checked": "2026-12-05",
+    "verdict": "Petscop is an authored horror series by Tony Domenico. His production account distinguishes custom software made for the videos from the supposedly recovered PlayStation game inside the story. The reviewed records do not establish a haunted retail release or a dark-web origin.",
+    "video": {
+      "id": "6e6RK8o1fcs",
+      "title": "Petscop",
+      "creator": "Petscop",
+      "publisherType": "Person",
+      "creatorUrl": "https://www.youtube.com/@Petscop",
+      "uploadDate": "2017-03-12",
+      "seconds": 548,
+      "contentNote": "Fictional game-based horror, eerie sound, darkness, and an unsettling shift in setting. Opening-episode spoilers. The wider series and linked reporting address abuse, trauma, and death. Playback is optional. Check on Dec 5, 2026: YouTube metadata says 9:08, but the embedded player displayed 1:06:35 and stayed at 0:00. Full playback is unverified."
+    },
+    "sources": [
+      {
+        "id": "upload",
+        "label": "Petscop — the first publisher upload",
+        "url": "https://www.youtube.com/watch?v=6e6RK8o1fcs",
+        "date": "2017-03-12",
+        "kind": "Original publisher record",
+        "note": "The exact title is Petscop. YouTube watch-page metadata reports 548 seconds (9:08); our embedded-player check showed a conflicting duration. The description includes a fictional note."
+      },
+      {
+        "id": "channel",
+        "label": "Petscop — official YouTube channel",
+        "url": "https://www.youtube.com/@Petscop",
+        "checked": "2026-12-05",
+        "kind": "Undated publisher channel",
+        "note": "The original series channel. Petscop is its displayed name; the interviews below identify the individual maker as Tony Domenico. This is an access date."
+      },
+      {
+        "id": "early-report",
+        "label": "Alex Barron — Petscop coverage in The New Yorker",
+        "url": "https://www.newyorker.com/culture/rabbit-holes/petscop-the-creepy-youtube-series-that-confounded-gamers-on-reddit",
+        "date": "2017-08-31",
+        "kind": "Contemporary independent reporting",
+        "note": "A dated account of the series and its audience before the later creator interviews. It is not a complete explanation of the fiction."
+      },
+      {
+        "id": "music",
+        "label": "Miguel Gallego — Behind the Music of Petscop, Bandcamp Daily",
+        "url": "https://daily.bandcamp.com/features/petscop-soundtrack-interview",
+        "date": "2020-01-23",
+        "kind": "Creator interview and music criticism",
+        "note": "Domenico discusses the soundtrack's aesthetic and influences. The critic's descriptions remain distinct from the maker's statements."
+      },
+      {
+        "id": "production",
+        "label": "Phillip Moyer — There's Something Hiding in Petscop, EGM",
+        "url": "https://egmnow.com/theres-something-hiding-in-petscop/",
+        "date": "2020-03-18",
+        "kind": "Direct creator interview and production reporting",
+        "note": "Explains Domenico's software and creative roles. Publication date verified against EGM's public post record; its current article page omits a dateline."
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "The embedded upload is titled Petscop 1",
+        "status": "Common episode label, different exact title",
+        "detail": "The exact title is Petscop. This file identifies the edition by its video ID, publisher channel, and March 12, 2017 upload date.",
+        "sources": [
+          "upload",
+          "channel"
+        ]
+      },
+      {
+        "claim": "YouTube metadata and the visible player agree on duration",
+        "status": "Display discrepancy observed",
+        "detail": "Watch-page metadata reports 548 seconds (9:08). On December 5, 2026, our embedded-player test displayed 1:06:35 and remained at 0:00. The cause and full playback are unverified.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "The story's note authenticates a 1997 game",
+        "status": "Fictional framing",
+        "detail": "A 6/13/97 date appears in the note reproduced in the upload description. It does not establish when real software was made or commercially released.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "claim": "There was actual software behind the recordings",
+        "status": "Reported production account",
+        "detail": "EGM describes Domenico's custom executable. That is different from the supposed lost PlayStation release within the fiction.",
+        "sources": [
+          "production"
+        ]
+      },
+      {
+        "claim": "The bright game gives way to a darker setting",
+        "status": "Documented episode premise",
+        "detail": "The contemporary report describes the opening's collecting game and the dark space reached after an instruction is followed.",
+        "sources": [
+          "early-report"
+        ]
+      },
+      {
+        "claim": "The soundtrack has an identifiable creative context",
+        "status": "Maker interview",
+        "detail": "Domenico discusses drawing on brighter PlayStation-era music in his Bandcamp Daily conversation.",
+        "sources": [
+          "music"
+        ]
+      },
+      {
+        "claim": "The recording proves a real haunting or dark-web discovery",
+        "status": "Not established",
+        "detail": "The reviewed publication trail and interviews identify creative production, rather than authenticating either origin claim.",
+        "sources": [
+          "upload",
+          "production"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2017-03-12",
+        "label": "The first upload is published",
+        "text": "Petscop appears on the publisher's channel. This dates the upload, not the game imagined by its story.",
+        "sources": [
+          "upload"
+        ]
+      },
+      {
+        "date": "2017-08-31",
+        "label": "Contemporary coverage records its reception",
+        "text": "The New Yorker publishes Alex Barron's report.",
+        "sources": [
+          "early-report"
+        ]
+      },
+      {
+        "date": "2020-01-23",
+        "label": "The maker discusses the music",
+        "text": "Bandcamp Daily publishes Miguel Gallego's interview feature.",
+        "sources": [
+          "music"
+        ]
+      },
+      {
+        "date": "2020-03-18",
+        "label": "A production interview examines the software",
+        "text": "EGM publishes Phillip Moyer's conversation with Domenico.",
+        "sources": [
+          "production"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "a-familiar-kind-of-recording",
+        "title": "A game recording with a private reason to exist",
+        "paragraphs": [
+          "Petscop begins as an apparent recording of an old game. A voice explains that he is demonstrating a discovery to someone else. EGM identifies this speaker as the character Paul. That seemingly small choice supplies two audiences: the person the speaker addresses and the strangers who encounter the upload. We are watching something that acts as though it already has a reason to exist without us.",
+          "Our reading is that this makes the presentation unusually inviting. Instead of announcing a horror story, it offers a practical demonstration. A viewer can begin by following what the player does, then gradually wonder what the demonstration leaves unexplained. The quiet promise is that ordinary attention will be enough. The tension begins when you realize how much of that promise depends on trusting someone else's access."
+        ],
+        "sources": [
+          "production"
+        ]
+      },
+      {
+        "id": "identify-the-upload",
+        "title": "The first episode's title is simply Petscop",
+        "paragraphs": [
+          "The original title is Petscop, even though viewers commonly distinguish it as the first episode. The publisher is the Petscop channel, and the linked upload dates to March 12, 2017. Watch-page metadata reports 548 seconds, or 9:08. Our embedded-player test showed a conflicting 1:06:35 total and did not advance from 0:00. We record that discrepancy without inferring an extended edition, an edit, or a specific technical cause.",
+          "The description also reproduces a note dated 6/13/97, including an unusual instruction. That date belongs to the material presented within the story. It cannot independently authenticate an old disc, an unreleased commercial product, or a twenty-year gap before discovery. Keeping the two records apart makes the premise easier to appreciate: the apparent past of the object is part of the fiction, while the upload has a public date."
+        ],
+        "sources": [
+          "upload",
+          "channel"
+        ]
+      },
+      {
+        "id": "software-and-fiction",
+        "title": "An invented lost game can still involve real software",
+        "paragraphs": [
+          "In EGM, Domenico describes making the executable used for the footage; the feature credits him with the software, art, music, voice work, and recordings. A custom production tool and a rediscovered retail game are separate claims. The reported production account supports the former.",
+          "Knowing that changes the useful question. Instead of asking whether an old machine somehow generated a supernatural incident, we can ask what becomes possible when someone designs a game specifically for a recording. An artist can shape both the environment and the encounter with it. Our analysis below considers the distance between the person apparently holding a controller and the viewer who can only watch."
+        ],
+        "sources": [
+          "production"
+        ]
+      },
+      {
+        "id": "the-controller-you-do-not-have",
+        "title": "The most important missing object is your controller",
+        "interpretation": true,
+        "paragraphs": [
+          "Imagine encountering an unexplained doorway while playing a game yourself. You could turn away, repeat an action, test a boundary, or decide that nothing useful was there. In a recording, those experiments belong to someone else. Our reading is that Petscop draws power from this unequal access. Familiarity with games suggests things you might try, while the video withholds the means to try them.",
+          "Pausing and replaying can help you inspect the record, but they cannot produce a different action inside it. That makes an apparently interactive world feel closed in a distinctive way. You are free to examine the evidence and dependent on the route selected for you. Notice when a question in your mind takes the form of a button press. The urge to test the game can itself become part of the suspense."
+        ],
+        "sources": []
+      },
+      {
+        "id": "music-as-a-promise",
+        "title": "Music can promise a world before you understand its rules",
+        "interpretation": true,
+        "paragraphs": [
+          "In Bandcamp Daily's interview, Domenico identifies the brighter side of PlayStation music as a loose target and connects nostalgia with fear. The feature also includes Gallego's criticism of the soundtrack. We take that production context as a starting point for our own question: what does familiar game music encourage you to assume about an unfamiliar place?",
+          "A playful sound can suggest that exploration will be manageable, that the world is designed to accommodate a player, or that mistakes have ordinary consequences. Those expectations can persist after the image stops supporting them. Try paying attention to the rules you infer from mood alone. A soundtrack need not announce danger to contribute to dread; it can make the loss of an earlier confidence more noticeable. That is our critical reading, rather than a decoded message in the score."
+        ],
+        "sources": [
+          "music"
+        ]
+      },
+      {
+        "id": "the-opening-changes-scale",
+        "title": "The opening's last turn changes the size of the question",
+        "interpretation": true,
+        "paragraphs": [
+          "Alex Barron's contemporary account describes collecting creatures, following an instruction, and arriving in darkness. Our reading of that change is a shift in what counts as the main attraction. A setting that initially offers recognizable activities can become a threshold. The viewer's working explanation has to expand, even though the form remains an ordinary-looking game recording.",
+          "This is a useful way to approach the first episode without declaring the entire series solved. An ending can reveal that your initial frame was too small without supplying the correct larger frame. Ask which expectation changed: your sense of the map, the purpose of the demonstration, or the reliability of the apparent game? Different answers can describe different effects of the same transition. They remain interpretations to test, not missing facts that this file claims to have recovered."
+        ],
+        "sources": [
+          "early-report"
+        ]
+      },
+      {
+        "id": "two-people-behind-a-design",
+        "title": "The real maker and the imagined developer are different roles",
+        "interpretation": true,
+        "paragraphs": [
+          "There are two kinds of authorship to keep in view. Outside the story, a person creates a work for an audience. Inside a lost-game fiction, someone appears to have made the object the narrator finds. Confusing those levels can turn a useful story question into an unsupported statement about a real person. A fictional design can suggest motives without documenting the maker's biography.",
+          "This separation gives you room to interpret a strange instruction or an uncomfortable arrangement. First ask what role it performs within the imagined game. Then ask what effect its presentation has on you as a viewer. Neither answer requires diagnosing an actual developer, investigating a supposed victim, or treating a fan theory as testimony. The series can create personal unease while the discussion stays attached to the artwork."
+        ],
+        "sources": []
+      },
+      {
+        "id": "a-first-viewing-without-an-answer-key",
+        "title": "Begin with one recording, not a complete answer key",
+        "paragraphs": [
+          "Use the official player above if you choose to watch. On the first pass, note what the recording actually demonstrates. On another, separate what you observed from what you assumed about the game. You can enjoy an unresolved question without importing the whole later mythology into the opening. The viewing note also distinguishes this episode from the wider series and linked reporting.",
+          "For another encounter with a deceptively ordinary format, follow the related files below: Dining Room examines a loop, while Teaching Jake makes a family recording unstable. In each case, ask what kind of access the presentation appears to offer. A clear publication trail can coexist with an uncertain fictional world; the uncertainty becomes more interesting when we can say where it belongs."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  {
     "slug": "dining-room-there-is-nothing",
     "number": "008",
     "displayCode": "DINING ROOM · THE LOOP",

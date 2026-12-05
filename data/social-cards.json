@@ -1,4 +1,12 @@
 {
+  "mysteries/petscop-first-recording.html": {
+    "path": "assets/social/mystery-petscop-first-recording-en.png",
+    "digest": "3697caa4bc9cb9174d4133f675a632a9678258d4050bc1b5f5d246ab6a757d72",
+    "sha256": "7f06f0bcbf806278a9ecd4b43a5eca62cba81c77c98a5a38abe30bea7d5fffab",
+    "width": 1200,
+    "height": 630,
+    "lang": "en"
+  },
   "mysteries/dining-room-there-is-nothing.html": {
     "path": "assets/social/mystery-dining-room-there-is-nothing-en.png",
     "digest": "e6c73d7ff6b62af19938b8ec4ec46230d2e58feac2829c59df3e17570d8f28d1",
