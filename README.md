@@ -1,6 +1,6 @@
 # Dark Echo
 
-Static horror video and fiction site at https://darkechoproject.github.io/darkecho/.
+Static horror video and fiction site at https://pcbrlab.online/.
 
 ## Edit and build
 
@@ -22,7 +22,7 @@ For a local preview:
 python scripts/serve.py
 ```
 
-Open `http://localhost:4173/darkecho/`. Use the same `/darkecho/` path as production.
+Open `http://localhost:4173/`. Preview routing uses the configured production base path.
 
 ## Update a video
 
