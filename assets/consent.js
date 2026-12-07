@@ -1,7 +1,7 @@
 /* Basic opt-in mode: no Analytics script or custom events before permission. */
 (() => {
   'use strict';
-  const key='darkecho-analytics-choice-v1',measurement='G-QSKD08ZSXE',base=document.querySelector('meta[name=site-base]')?.content||'/darkecho/';
+  const key='darkecho-analytics-choice-v1',measurement='G-QSKD08ZSXE',base=document.querySelector('meta[name=site-base]')?.content||'/';
   const arabic=document.documentElement.lang==='ar';
   let decision=null,loaded=false,previousFocus=null;
   try{const value=localStorage.getItem(key);if(value==='yes'||value==='no')decision=value;}catch(_){}
