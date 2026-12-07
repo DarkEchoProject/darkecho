@@ -1,23 +1,10 @@
 # Hosting notes
 
-The production base URL remains `https://darkechoproject.github.io/darkecho/`.
+The planned production base URL is `https://pcbrlab.online/`. The old GitHub Pages project URL is `https://darkechoproject.github.io/darkecho/`. During migration retain all page paths relative to the base. Do not publish until the custom domain, HTTPS, old-to-new redirects and generated site have been validated; submit the new sitemap in Search Console and retain the old property.
 
 ## robots.txt at the host root
 
-Crawler rules are read from `https://darkechoproject.github.io/robots.txt`, not a repository subpath. The root URL currently returns 404. The corresponding account-root repository was not available through the connected GitHub account during this repair.
-
-The project retains a clearly commented `robots.txt` copy for reuse. This copy is not described as a working host-root policy. Its absence at the host root does not prevent Google from crawling the public project pages.
-
-If a root site or custom host becomes available, publish this at that host's `/robots.txt`, retaining any other projects' existing rules:
-
-```text
-User-agent: *
-Allow: /
-
-Sitemap: https://darkechoproject.github.io/darkecho/sitemap.xml
-```
-
-The project sitemap is linked from the website footer, contains indexable watch pages, and can be submitted directly to the site's verified Search Console property. No Search Console submission is claimed by this repository.
+The generator writes crawler rules and the configured sitemap URL to `robots.txt`. On the custom root domain it is served at `https://pcbrlab.online/robots.txt`. The generated sitemap must contain only indexable canonical URLs on the new domain. Search Console submission and live redirect checks require separate verification.
 
 ## Security policies
 

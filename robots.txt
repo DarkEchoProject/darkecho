@@ -1,5 +1,4 @@
-# Project-path copy. Host robots rules must be served from /robots.txt.
 User-agent: *
 Allow: /
 
-Sitemap: https://darkechoproject.github.io/darkecho/sitemap.xml
+Sitemap: https://pcbrlab.online/sitemap.xml

@@ -50,14 +50,14 @@ class PreviewRoutingTests(unittest.TestCase):
 
     def test_head_uses_same_project_path_as_get(self):
         handler = self.handler('/darkecho/watch/example.html?v=1', 'HEAD')
-        with patch('http.server.SimpleHTTPRequestHandler.do_HEAD') as head:
+        with patch('serve.PREFIX','/darkecho/'), patch('http.server.SimpleHTTPRequestHandler.do_HEAD') as head:
             handler.do_HEAD()
         head.assert_called_once()
         self.assertEqual(handler.path, '/watch/example.html?v=1')
 
     def test_get_uses_project_path(self):
         handler = self.handler('/darkecho/index.html')
-        with patch('http.server.SimpleHTTPRequestHandler.do_GET') as get:
+        with patch('serve.PREFIX','/darkecho/'), patch('http.server.SimpleHTTPRequestHandler.do_GET') as get:
             handler.do_GET()
         get.assert_called_once()
         self.assertEqual(handler.path, '/index.html')
@@ -75,8 +75,24 @@ class PreviewRoutingTests(unittest.TestCase):
 
     def test_slash_redirect(self):
         handler = self.handler('/darkecho')
-        handler.do_GET()
+        with patch('serve.PREFIX','/darkecho/'):
+            handler.do_GET()
         handler.send_header.assert_called_with('Location', '/darkecho/')
+
+    def test_root_preview_get(self):
+        handler = self.handler('/index.html?v=1')
+        with patch('serve.PREFIX','/'), patch('http.server.SimpleHTTPRequestHandler.do_GET') as get:
+            handler.do_GET()
+        get.assert_called_once()
+        self.assertEqual(handler.path, '/index.html?v=1')
+        handler.send_response.assert_not_called()
+
+    def test_root_preview_head(self):
+        handler = self.handler('/watch/example.html?v=1','HEAD')
+        with patch('serve.PREFIX','/'), patch('http.server.SimpleHTTPRequestHandler.do_HEAD') as head:
+            handler.do_HEAD()
+        head.assert_called_once()
+        self.assertEqual(handler.path, '/watch/example.html?v=1')
 
 
 if __name__ == '__main__': unittest.main()

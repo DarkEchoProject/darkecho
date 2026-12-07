@@ -85,7 +85,9 @@ for item in manifest:
    value=a.get(attribute,'')
    if not value or value.startswith(('data:','mailto:','tel:','https://www.youtube','https://github.com')):continue
    u=urlsplit(value)
-   if u.scheme and u.netloc!='darkechoproject.github.io':continue
+   if u.netloc and u.netloc!=urlsplit(BASE).netloc:
+    require(not (u.netloc=='darkechoproject.github.io' and u.path.startswith('/darkecho/')),f'{path}: stale production host {value}')
+    continue
    targetpath=unquote(u.path)
    if targetpath.startswith(PREFIX):targetpath=targetpath[len(PREFIX):] or 'index.html'
    elif targetpath=='':targetpath=path
