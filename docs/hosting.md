@@ -1,6 +1,6 @@
 # Hosting notes
 
-The planned production base URL is `https://pcbrlab.online/`. The old GitHub Pages project URL is `https://darkechoproject.github.io/darkecho/`. During migration retain all page paths relative to the base. Do not publish until the custom domain, HTTPS, old-to-new redirects and generated site have been validated; submit the new sitemap in Search Console and retain the old property.
+The production base URL is `https://pcbrlab.online/`. The old GitHub Pages project URL is `https://darkechoproject.github.io/darkecho/`. The migration kept page paths relative to the base. The site owner confirmed HTTPS, permanent redirects, and discovery of 104 URLs from the new sitemap in Search Console. Keep the legacy property for migration monitoring. The release workflow reads the production URL from `data/site.json`.
 
 ## robots.txt at the host root
 
