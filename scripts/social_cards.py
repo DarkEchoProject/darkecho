@@ -1,5 +1,7 @@
 """Deterministic editorial share graphics; no remote images or rendering service."""
 from pathlib import Path
+
+from build_text import write_generated_text
 import hashlib
 import json
 import os
@@ -108,5 +110,5 @@ def build_cards(root, items):
             render_card(target, item)
         records[key] = {'path': relative, 'digest': digest, 'sha256': hashlib.sha256(target.read_bytes()).hexdigest(), 'width': WIDTH, 'height': HEIGHT, 'lang': item.get('lang', 'en')}
         paths[key] = relative
-    record_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    write_generated_text(record_path, json.dumps(records, ensure_ascii=False, indent=2) + '\n')
     return paths

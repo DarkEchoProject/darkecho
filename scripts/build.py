@@ -8,6 +8,7 @@ import base64,hashlib,html,json,re,sys
 from growth import Growth
 from social_cards import build_cards
 from catalog import validate_catalog
+from build_text import asset_version, write_generated_text
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=json.loads((ROOT/'data/site.json').read_text(encoding='utf-8'))
@@ -35,8 +36,7 @@ def duration(seconds):
  h,rem=divmod(seconds,3600);m,s=divmod(rem,60)
  return f'{h}:{m:02d}:{s:02d}' if h else f'{m}:{s:02d}'
 def views(n):return f'{n:,}'
-def version(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()[:12]
-def asset(path):return link(path)+'?v='+version(path)
+def asset(path):return link(path)+'?v='+asset_version(ROOT/path)
 PLAY='<svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true"><path d="M3 2v16l13-8Z" fill="currentColor"/></svg>'
 MENU='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="1.5"/></svg>'
 CLOSE='<svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="m3 3 9 9M12 3l-9 9" stroke="currentColor" stroke-width="1.6"/></svg>'
@@ -110,7 +110,7 @@ def write_page(path,title,description,body,*,active='',schema=None,social=None,i
 '''
  dest=ROOT/path;unchanged=dest.is_file() and dest.read_text(encoding='utf-8')==text
  page_modified=modified or (PREVIOUS_MODIFIED.get(path,TODAY) if unchanged else TODAY)
- dest.parent.mkdir(exist_ok=True,parents=True);dest.write_text(text,encoding='utf-8')
+ dest.parent.mkdir(exist_ok=True,parents=True);write_generated_text(dest,text)
  GENERATED.append({'path':path,'index':index,'modified':page_modified})
 
 def section(id,title,subtitle,items,more_url=None):
@@ -305,9 +305,9 @@ def sitemap():
  urls=[p for p in GENERATED if p['index']]
  body='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
  for p in urls:body+=f'  <url><loc>{e(canonical(p["path"]))}</loc><lastmod>{p["modified"]}</lastmod></url>\n'
- body+='</urlset>\n';(ROOT/'sitemap.xml').write_text(body)
- (ROOT/'robots.txt').write_text(('' if PREFIX=='/' else '# Project-path copy. Host robots rules must be served from /robots.txt.\n')+'User-agent: *\nAllow: /\n\nSitemap: '+BASE+'sitemap.xml\n')
- (ROOT/'data/build-manifest.json').write_text(json.dumps({'version':SITE['revision'],'catalogUpdated':UPDATED,'generated':GENERATED},indent=2)+'\n')
+ body+='</urlset>\n';write_generated_text(ROOT/'sitemap.xml',body)
+ write_generated_text(ROOT/'robots.txt',('' if PREFIX=='/' else '# Project-path copy. Host robots rules must be served from /robots.txt.\n')+'User-agent: *\nAllow: /\n\nSitemap: '+BASE+'sitemap.xml\n')
+ write_generated_text(ROOT/'data/build-manifest.json',json.dumps({'version':SITE['revision'],'catalogUpdated':UPDATED,'generated':GENERATED},indent=2)+'\n')
 
 def main():
  global SOCIAL,GROWTH

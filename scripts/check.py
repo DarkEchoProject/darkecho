@@ -6,6 +6,7 @@ from urllib.parse import urlsplit,unquote,parse_qs
 from collections import Counter
 import base64,hashlib,json,re,xml.etree.ElementTree as ET
 from catalog import validate_catalog
+from build_text import asset_version
 from social_cards import png_size
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -95,7 +96,7 @@ for item in manifest:
    link_count+=1
    require((ROOT/targetpath).is_file(),f'{path}: missing target {value}')
    if u.query and tag in ['link','script'] and (ROOT/targetpath).is_file():
-    digest=hashlib.sha256((ROOT/targetpath).read_bytes()).hexdigest()[:12]
+    digest=asset_version(ROOT/targetpath)
     require(u.query=='v='+digest,f'{path}: stale asset version {value}')
    if u.fragment and targetpath in docs:require(u.fragment in docs[targetpath].ids,f'{path}: missing fragment {value}')
 
