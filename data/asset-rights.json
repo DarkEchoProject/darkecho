@@ -1,0 +1,781 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "850b48226455bf71130c0bb88a048274036dc5fe",
+  "default_ad_status": "hold",
+  "assets": [
+    {
+      "id": "assets/brand/atmosphere.webp",
+      "kind": "brand_image",
+      "path": "assets/brand/atmosphere.webp",
+      "sha256": "aec621873a2eaefa98d15190a94cb62d6e0f3782ef0424832d13acf2f82fc863",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/brand/atmosphere.webp",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "First tracked in site repair commit on 2026-11-22. No earlier source file or creator/permission record established.",
+      "first_tracked_commit": "e8f2ac7d15112da03c846d71799956b0429d9c0e"
+    },
+    {
+      "id": "assets/brand/icon-180.png",
+      "kind": "brand_image",
+      "path": "assets/brand/icon-180.png",
+      "sha256": "511a13fe99855cd1fa239b42a11bda0d8252152b258a4f42f0440e29267555bc",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/brand/icon-180.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "First tracked in site repair commit on 2026-11-22. No earlier source file or creator/permission record established.",
+      "first_tracked_commit": "e8f2ac7d15112da03c846d71799956b0429d9c0e"
+    },
+    {
+      "id": "assets/brand/icon-48.png",
+      "kind": "brand_image",
+      "path": "assets/brand/icon-48.png",
+      "sha256": "ea75d1a95f1372ba24a2d57d476628fa659e2c1e00625ab54653a702801dcb71",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/brand/icon-48.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "First tracked in site repair commit on 2026-11-22. No earlier source file or creator/permission record established.",
+      "first_tracked_commit": "e8f2ac7d15112da03c846d71799956b0429d9c0e"
+    },
+    {
+      "id": "assets/catalog-tools.js",
+      "kind": "site_runtime",
+      "path": "assets/catalog-tools.js",
+      "sha256": "b893c890abc7ea79d18f99be8be9cd26788ca80dd75610ec00afa678ba53967f",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/catalog-tools.js",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/consent.js",
+      "kind": "site_runtime",
+      "path": "assets/consent.js",
+      "sha256": "74c48dba2382c011cd3d5c3ef7571d8473a774b2a82ef13e49fef2f911890c9c",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/consent.js",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/growth.css",
+      "kind": "site_runtime",
+      "path": "assets/growth.css",
+      "sha256": "988e5412b792b0d501080d6ac6cfcf5ff7e8050fb77629f66335c3f50e1fb3cc",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/growth.css",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/quiz-tools.js",
+      "kind": "site_runtime",
+      "path": "assets/quiz-tools.js",
+      "sha256": "12ac7008e6b27cdd6a75424ff3c7d81e7bd877a040440e74c3d29ab4f9356670",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/quiz-tools.js",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/quiz.js",
+      "kind": "site_runtime",
+      "path": "assets/quiz.js",
+      "sha256": "40d48409627f6d67a187af499c626b06a5f66a85db19444c5abf405ab5f8e937",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/quiz.js",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/site.css",
+      "kind": "site_runtime",
+      "path": "assets/site.css",
+      "sha256": "fb39e08dafef0891478e594e5a102781eb14470125f61aebee4cc3b5c92df0e6",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/site.css",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/site.js",
+      "kind": "site_runtime",
+      "path": "assets/site.js",
+      "sha256": "50eb65d98e9d50175c440f02336f61a169c428880c2c86058284b87cbf4245be",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/site.js",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Tracked first-party runtime. No remote font was detected in the dependency audit."
+    },
+    {
+      "id": "assets/social/guide-check-a-viral-video-source.png",
+      "kind": "generated_social_card",
+      "path": "assets/social/guide-check-a-viral-video-source.png",
+      "sha256": "7299e85dc254c7e9bec79fa175677bf34a240017cdc5b45d96e21fa450876abe",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/social/guide-check-a-viral-video-source.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "guides/check-a-viral-video-source.html"
+      ],
+      "depends_on": [
+        "font:card-generator"
+      ],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Site-generated art and text verified in scripts/social_cards.py and data/social-cards.json; exact build font lineage and signoff not recorded."
+    },
+    {
+      "id": "assets/social/guide-what-is-an-arg.png",
+      "kind": "generated_social_card",
+      "path": "assets/social/guide-what-is-an-arg.png",
+      "sha256": "01addb01be43ae4b45873f75496cb2467acfc97e585a58a96eb3cb74a51ac3f9",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/social/guide-what-is-an-arg.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "guides/what-is-an-arg.html"
+      ],
+      "depends_on": [
+        "font:card-generator"
+      ],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Site-generated art and text verified in scripts/social_cards.py and data/social-cards.json; exact build font lineage and signoff not recorded."
+    },
+    {
+      "id": "assets/social/guide-what-is-analog-horror.png",
+      "kind": "generated_social_card",
+      "path": "assets/social/guide-what-is-analog-horror.png",
+      "sha256": "3a69a66005b511ec24d456fc65a4851c164a78ce3828e9260de6ea96a9c6c420",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/social/guide-what-is-analog-horror.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "guides/what-is-analog-horror.html"
+      ],
+      "depends_on": [
+        "font:card-generator"
+      ],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Site-generated art and text verified in scripts/social_cards.py and data/social-cards.json; exact build font lineage and signoff not recorded."
+    },
+    {
+      "id": "assets/social/quiz-ar.png",
+      "kind": "generated_social_card",
+      "path": "assets/social/quiz-ar.png",
+      "sha256": "b18a08cdf96761b224314ef013e812ec41bc3037409c988038a5f8457063207c",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/social/quiz-ar.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html"
+      ],
+      "depends_on": [
+        "font:card-generator"
+      ],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Site-generated art and text verified in scripts/social_cards.py and data/social-cards.json; exact build font lineage and signoff not recorded."
+    },
+    {
+      "id": "assets/social/quiz-en.png",
+      "kind": "generated_social_card",
+      "path": "assets/social/quiz-en.png",
+      "sha256": "95462b7c8c76861382bb28bb0f652d285ecbfa61000288302dbd4f0f831e6560",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/assets/social/quiz-en.png",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "quiz.html"
+      ],
+      "depends_on": [
+        "font:card-generator"
+      ],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Site-generated art and text verified in scripts/social_cards.py and data/social-cards.json; exact build font lineage and signoff not recorded."
+    },
+    {
+      "id": "data/guides.json",
+      "kind": "editorial_record",
+      "path": "data/guides.json",
+      "sha256": "58d7645adfd3d6183bf465b6e4d2f29d772b7878b1329097fb9fb86acc812e5c",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/data/guides.json",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Independently authored guide/quiz and linked sources; editor signoff and any quotation scope still require a recorded decision."
+    },
+    {
+      "id": "data/quiz.json",
+      "kind": "editorial_record",
+      "path": "data/quiz.json",
+      "sha256": "1f8df6814307edf858f5e03c037eace3ab82ee795abd9985b7e4303c25f86139",
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/data/quiz.json",
+      "origin_status": "repository_copy_verified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [],
+      "attribution": null,
+      "obligations": [],
+      "pages": [
+        "ar/quiz.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "Independently authored guide/quiz and linked sources; editor signoff and any quotation scope still require a recorded decision."
+    },
+    {
+      "id": "font:card-generator",
+      "kind": "build_font",
+      "path": null,
+      "sha256": null,
+      "source_url": "https://github.com/DarkEchoProject/darkecho/blob/850b48226455bf71130c0bb88a048274036dc5fe/scripts/social_cards.py#L22",
+      "origin_status": "font_candidates_identified",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "evidence_refs": [
+        "https://dejavu-fonts.github.io/License.html",
+        "https://learn.microsoft.com/en-gb/typography/fonts/font-faq"
+      ],
+      "attribution": null,
+      "obligations": [
+        "Record exact font family, build font version and permitted output scope before card approval."
+      ],
+      "pages": [
+        "ar/quiz.html",
+        "guides/check-a-viral-video-source.html",
+        "guides/what-is-an-arg.html",
+        "guides/what-is-analog-horror.html",
+        "quiz.html"
+      ],
+      "depends_on": [],
+      "reviewer": null,
+      "approved_on": null,
+      "reviewed_on": "2026-12-12",
+      "notes": "The renderer selects installed DejaVu Sans or Windows Arial. Scratch renders using DejaVu Sans 2.37 and the installed Arial did not match the existing PNGs pixel for pixel. The exact historical font and renderer build are unverified; candidate licence terms are linked. No font file is distributed."
+    },
+    {
+      "id": "assets/thumbs/UU3ew3Ss2t4-r1-320.webp",
+      "path": "assets/thumbs/UU3ew3Ss2t4-r1-320.webp",
+      "kind": "thumbnail",
+      "sha256": "6a3eb3ecdf41f3358a32a2331c11e22e4344c5827d606f6705705f6c487ccbc3",
+      "origin_status": "original_artwork",
+      "source_url": null,
+      "source_file_url": null,
+      "source_sha256": "44fbacf0ff74431307ef213b42195077ae086fd0a4cadae12518f7290b88f71c",
+      "rights_status": "approved_replacement",
+      "commercial_web": "publisher_authorized_original",
+      "attribution": "Dark Echo Editorial",
+      "reviewed_on": "2026-12-12",
+      "notes": "Illustrative graphic, not a product screenshot.",
+      "pages": [
+        "earn-with-nasser.html",
+        "watch-later.html",
+        "watch/Tp8nJznNSzI.html",
+        "watch/k1FzFxkUnK0.html"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "assets/thumbs/UU3ew3Ss2t4-r1-640.webp",
+      "path": "assets/thumbs/UU3ew3Ss2t4-r1-640.webp",
+      "kind": "thumbnail",
+      "sha256": "b62babf6e03b7dea23f27f7220ff5bb7609ee5ce289ae64b3e83553afa77d279",
+      "origin_status": "original_artwork",
+      "source_url": null,
+      "source_file_url": null,
+      "source_sha256": "44fbacf0ff74431307ef213b42195077ae086fd0a4cadae12518f7290b88f71c",
+      "rights_status": "approved_replacement",
+      "commercial_web": "publisher_authorized_original",
+      "attribution": "Dark Echo Editorial",
+      "reviewed_on": "2026-12-12",
+      "notes": "Illustrative graphic, not a product screenshot.",
+      "pages": [
+        "earn-with-nasser.html",
+        "watch-later.html",
+        "watch/Tp8nJznNSzI.html",
+        "watch/UU3ew3Ss2t4.html",
+        "watch/k1FzFxkUnK0.html"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "assets/thumbs/Wfr-FO9OZtI-r1-320.webp",
+      "path": "assets/thumbs/Wfr-FO9OZtI-r1-320.webp",
+      "kind": "thumbnail",
+      "sha256": "0f03590ffc5c166f6ef8cccf2c236d7ed3d989321a90371032b3913978cb7a49",
+      "origin_status": "verified_agency_record",
+      "source_url": "https://www.usgs.gov/media/images/flooded-highway",
+      "source_file_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/minot_hwy2_3.jpg",
+      "source_sha256": "bbe10539eb191e5942a7bee723865f7763bc9ca0afe81bc9e42ee457a5feb756",
+      "rights_status": "approved_replacement",
+      "commercial_web": "documented_us_public_domain",
+      "attribution": "Joel M. Galloway / U.S. Geological Survey",
+      "reviewed_on": "2026-12-12",
+      "notes": "Archival illustration: Highway 2 near Minot, North Dakota, 2011. It is not footage from this video or a live alert.",
+      "pages": [
+        "more-videos.html",
+        "watch-later.html",
+        "watch/I_xC9SUTWnY.html"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "assets/thumbs/Wfr-FO9OZtI-r1-640.webp",
+      "path": "assets/thumbs/Wfr-FO9OZtI-r1-640.webp",
+      "kind": "thumbnail",
+      "sha256": "f9f032af85a0016338e0b3ec30b77051a3e2d843ab82e367caadf3e1beb4b660",
+      "origin_status": "verified_agency_record",
+      "source_url": "https://www.usgs.gov/media/images/flooded-highway",
+      "source_file_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/minot_hwy2_3.jpg",
+      "source_sha256": "bbe10539eb191e5942a7bee723865f7763bc9ca0afe81bc9e42ee457a5feb756",
+      "rights_status": "approved_replacement",
+      "commercial_web": "documented_us_public_domain",
+      "attribution": "Joel M. Galloway / U.S. Geological Survey",
+      "reviewed_on": "2026-12-12",
+      "notes": "Archival illustration: Highway 2 near Minot, North Dakota, 2011. It is not footage from this video or a live alert.",
+      "pages": [
+        "more-videos.html",
+        "watch-later.html",
+        "watch/I_xC9SUTWnY.html",
+        "watch/Wfr-FO9OZtI.html"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "assets/brand/icon-512.png",
+      "path": "assets/brand/icon-512.png",
+      "kind": "brand_image",
+      "sha256": "038c9c633780d64e263756c203d555e7570d639bf80d83db418b37f0312d0b78",
+      "source_url": null,
+      "first_tracked_commit": "e8f2ac7d15112da03c846d71799956b0429d9c0e",
+      "origin_status": "first_tracked_revision_known",
+      "rights_status": "pending_evidence",
+      "commercial_web": "unverified",
+      "notes": "Creator and original licence not established."
+    },
+    {
+      "id": "assets/thumbs/G7WpKyIxQu0-r1-320.webp",
+      "path": "assets/thumbs/G7WpKyIxQu0-r1-320.webp",
+      "kind": "thumbnail",
+      "sha256": "1db662971f5fdef43ba14c7cc8b17aefbfa8a79a57ff7996019872db48edc936",
+      "origin_status": "verified_smithsonian_item",
+      "source_url": "https://volcano.si.edu/gallery/ShowImage.cfm?photo=GVP-11886",
+      "source_file_url": "https://volcano.si.edu/gallery/photos/GVP-11886.jpg",
+      "source_sha256": "6ab61d69d36b95ed45a7229a43b941b21d4ced31e34c9a879aeadcf0e5b7e556",
+      "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_status": "approved_replacement",
+      "commercial_web": "documented_public_domain_mark",
+      "attribution": "NOAA NeMO Observatory, via Smithsonian Global Volcanism Program",
+      "reviewed_on": "2026-12-12",
+      "notes": "Archival seafloor photograph of lava pillars associated with the 1998 eruption. It does not depict a 2025 event or a current forecast.",
+      "pages": [
+        "more-videos.html",
+        "watch-later.html",
+        "watch/--TBJ8EJ1HM.html",
+        "watch/42erdKx_N7I.html",
+        "watch/4e_pa7POCEk.html",
+        "watch/83NIGGgCB7o.html",
+        "watch/Cmmnq0NCu3k.html",
+        "watch/ObW6vSLAtaw.html",
+        "watch/pkxsSTwy3LM.html",
+        "watch/ppGvfSAikkE.html",
+        "watch/pqTXXN1ofms.html",
+        "watch/qggSBIcvd8M.html",
+        "watch/zC8KfaunjDE.html"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "assets/thumbs/G7WpKyIxQu0-r1-640.webp",
+      "path": "assets/thumbs/G7WpKyIxQu0-r1-640.webp",
+      "kind": "thumbnail",
+      "sha256": "b604e345d5df87f9490fd77ecf8c62817132312808e4b313a181493bb18adb5d",
+      "origin_status": "verified_smithsonian_item",
+      "source_url": "https://volcano.si.edu/gallery/ShowImage.cfm?photo=GVP-11886",
+      "source_file_url": "https://volcano.si.edu/gallery/photos/GVP-11886.jpg",
+      "source_sha256": "6ab61d69d36b95ed45a7229a43b941b21d4ced31e34c9a879aeadcf0e5b7e556",
+      "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_status": "approved_replacement",
+      "commercial_web": "documented_public_domain_mark",
+      "attribution": "NOAA NeMO Observatory, via Smithsonian Global Volcanism Program",
+      "reviewed_on": "2026-12-12",
+      "notes": "Archival seafloor photograph of lava pillars associated with the 1998 eruption. It does not depict a 2025 event or a current forecast.",
+      "pages": [
+        "more-videos.html",
+        "watch-later.html",
+        "watch/--TBJ8EJ1HM.html",
+        "watch/42erdKx_N7I.html",
+        "watch/4e_pa7POCEk.html",
+        "watch/83NIGGgCB7o.html",
+        "watch/Cmmnq0NCu3k.html",
+        "watch/G7WpKyIxQu0.html",
+        "watch/ObW6vSLAtaw.html",
+        "watch/pkxsSTwy3LM.html",
+        "watch/ppGvfSAikkE.html",
+        "watch/pqTXXN1ofms.html",
+        "watch/qggSBIcvd8M.html",
+        "watch/zC8KfaunjDE.html"
+      ],
+      "depends_on": []
+    }
+  ],
+  "page_candidates": {
+    "guides/what-is-analog-horror.html": {
+      "candidate_only": true,
+      "ad_status": "hold",
+      "assets": [
+        "assets/brand/atmosphere.webp",
+        "assets/brand/icon-180.png",
+        "assets/brand/icon-48.png",
+        "assets/catalog-tools.js",
+        "assets/consent.js",
+        "assets/growth.css",
+        "assets/site.css",
+        "assets/site.js",
+        "assets/social/guide-what-is-analog-horror.png",
+        "data/guides.json"
+      ],
+      "reference_urls": [
+        "https://t.me/share/url?url=https%3A%2F%2Fpcbrlab.online%2Fguides%2Fwhat-is-analog-horror.html&text=What%20Is%20Analog%20Horror%3F%20A%20Guide%20to%20the%20Uneasy%20Signal",
+        "https://wa.me/?text=What%20Is%20Analog%20Horror%3F%20A%20Guide%20to%20the%20Uneasy%20Signal%0Ahttps%3A%2F%2Fpcbrlab.online%2Fguides%2Fwhat-is-analog-horror.html",
+        "https://www.fangoria.com/local-58-season-3-shudder-exclusive-kris-straub-interview/",
+        "https://www.patreon.com/krisstraub/posts/new-horror-on-58-4114380",
+        "https://www.youtube.com/@DarkEchoProject",
+        "https://www.youtube.com/@DarkEchoProject?sub_confirmation=1"
+      ],
+      "external_assets": [],
+      "conditional_runtime": [
+        "analytics-after-analytics-consent"
+      ]
+    },
+    "guides/what-is-an-arg.html": {
+      "candidate_only": true,
+      "ad_status": "hold",
+      "assets": [
+        "assets/brand/atmosphere.webp",
+        "assets/brand/icon-180.png",
+        "assets/brand/icon-48.png",
+        "assets/catalog-tools.js",
+        "assets/consent.js",
+        "assets/growth.css",
+        "assets/site.css",
+        "assets/site.js",
+        "assets/social/guide-what-is-an-arg.png",
+        "data/guides.json"
+      ],
+      "reference_urls": [
+        "https://t.me/share/url?url=https%3A%2F%2Fpcbrlab.online%2Fguides%2Fwhat-is-an-arg.html&text=What%20Is%20an%20ARG%3F%20A%20Guide%20to%20Fictional%20Clue%20Trails",
+        "https://wa.me/?text=What%20Is%20an%20ARG%3F%20A%20Guide%20to%20Fictional%20Clue%20Trails%0Ahttps%3A%2F%2Fpcbrlab.online%2Fguides%2Fwhat-is-an-arg.html",
+        "https://www.christydena.com/wp-content/uploads/2007/11/igda-alternaterealitygames-whitepaper-2006.pdf",
+        "https://www.krisstraub.com/",
+        "https://www.youtube.com/@DarkEchoProject",
+        "https://www.youtube.com/@DarkEchoProject?sub_confirmation=1"
+      ],
+      "external_assets": [],
+      "conditional_runtime": [
+        "analytics-after-analytics-consent"
+      ]
+    },
+    "guides/check-a-viral-video-source.html": {
+      "candidate_only": true,
+      "ad_status": "hold",
+      "assets": [
+        "assets/brand/atmosphere.webp",
+        "assets/brand/icon-180.png",
+        "assets/brand/icon-48.png",
+        "assets/catalog-tools.js",
+        "assets/consent.js",
+        "assets/growth.css",
+        "assets/site.css",
+        "assets/site.js",
+        "assets/social/guide-check-a-viral-video-source.png",
+        "data/guides.json"
+      ],
+      "reference_urls": [
+        "https://datajournalism.com/read/handbook/verification-1/verifying-video/5-verifying-video",
+        "https://t.me/share/url?url=https%3A%2F%2Fpcbrlab.online%2Fguides%2Fcheck-a-viral-video-source.html&text=How%20to%20Check%20Where%20a%20Viral%20Video%20Came%20From",
+        "https://wa.me/?text=How%20to%20Check%20Where%20a%20Viral%20Video%20Came%20From%0Ahttps%3A%2F%2Fpcbrlab.online%2Fguides%2Fcheck-a-viral-video-source.html",
+        "https://www.youtube.com/@DarkEchoProject",
+        "https://www.youtube.com/@DarkEchoProject?sub_confirmation=1",
+        "https://www.youtube.com/watch?v=H4dGpz6cnHo"
+      ],
+      "external_assets": [],
+      "conditional_runtime": [
+        "analytics-after-analytics-consent"
+      ]
+    },
+    "quiz.html": {
+      "candidate_only": true,
+      "ad_status": "hold",
+      "assets": [
+        "assets/brand/atmosphere.webp",
+        "assets/brand/icon-180.png",
+        "assets/brand/icon-48.png",
+        "assets/catalog-tools.js",
+        "assets/consent.js",
+        "assets/growth.css",
+        "assets/quiz-tools.js",
+        "assets/quiz.js",
+        "assets/site.css",
+        "assets/site.js",
+        "assets/social/quiz-en.png",
+        "data/quiz.json"
+      ],
+      "reference_urls": [
+        "https://t.me/share/url?url=https%3A%2F%2Fpcbrlab.online%2Fquiz.html&text=Fact%20or%20Fiction%3F",
+        "https://wa.me/?text=Fact%20or%20Fiction%3F%0Ahttps%3A%2F%2Fpcbrlab.online%2Fquiz.html",
+        "https://www.youtube.com/@DarkEchoProject",
+        "https://www.youtube.com/@DarkEchoProject?sub_confirmation=1"
+      ],
+      "external_assets": [],
+      "conditional_runtime": [
+        "analytics-after-analytics-consent"
+      ]
+    },
+    "ar/quiz.html": {
+      "candidate_only": true,
+      "ad_status": "hold",
+      "assets": [
+        "assets/brand/atmosphere.webp",
+        "assets/brand/icon-180.png",
+        "assets/brand/icon-48.png",
+        "assets/catalog-tools.js",
+        "assets/consent.js",
+        "assets/growth.css",
+        "assets/quiz-tools.js",
+        "assets/quiz.js",
+        "assets/site.css",
+        "assets/site.js",
+        "assets/social/quiz-ar.png",
+        "data/quiz.json"
+      ],
+      "reference_urls": [
+        "https://t.me/share/url?url=https%3A%2F%2Fpcbrlab.online%2Far%2Fquiz.html&text=%D8%AD%D9%82%D9%8A%D9%82%D8%A9%20%D8%A3%D9%85%20%D8%AA%D9%85%D8%AB%D9%8A%D9%84%D8%9F",
+        "https://wa.me/?text=%D8%AD%D9%82%D9%8A%D9%82%D8%A9%20%D8%A3%D9%85%20%D8%AA%D9%85%D8%AB%D9%8A%D9%84%D8%9F%0Ahttps%3A%2F%2Fpcbrlab.online%2Far%2Fquiz.html",
+        "https://www.youtube.com/@DarkEchoProject",
+        "https://www.youtube.com/@DarkEchoProject?sub_confirmation=1"
+      ],
+      "external_assets": [],
+      "conditional_runtime": [
+        "analytics-after-analytics-consent"
+      ]
+    }
+  },
+  "thumbnail_credits": {
+    "UU3ew3Ss2t4": {
+      "title": "Original conversation illustration",
+      "label": "Dark Echo Editorial",
+      "source_url": null,
+      "source_file_url": null,
+      "rights_basis": "Original geometric artwork produced for Dark Echo under the approved replacement, with no imported media or fonts",
+      "note": "Illustrative graphic, not a product screenshot.",
+      "input_sha256": "44fbacf0ff74431307ef213b42195077ae086fd0a4cadae12518f7290b88f71c"
+    },
+    "Wfr-FO9OZtI": {
+      "title": "Flooded Highway",
+      "label": "Joel M. Galloway / U.S. Geological Survey",
+      "source_url": "https://www.usgs.gov/media/images/flooded-highway",
+      "source_file_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/minot_hwy2_3.jpg",
+      "rights_basis": "USGS item: U.S. public domain",
+      "note": "Archival illustration: Highway 2 near Minot, North Dakota, 2011. It is not footage from this video or a live alert.",
+      "input_sha256": "bbe10539eb191e5942a7bee723865f7763bc9ca0afe81bc9e42ee457a5feb756"
+    },
+    "G7WpKyIxQu0": {
+      "title": "Axial Seamount lava pillars (GVP-11886)",
+      "label": "NOAA NeMO Observatory, via Smithsonian Global Volcanism Program",
+      "source_url": "https://volcano.si.edu/gallery/ShowImage.cfm?photo=GVP-11886",
+      "source_file_url": "https://volcano.si.edu/gallery/photos/GVP-11886.jpg",
+      "rights_basis": "Public Domain Mark 1.0 as identified on the Smithsonian item",
+      "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "note": "Archival seafloor photograph of lava pillars associated with the 1998 eruption. It does not depict a 2025 event or a current forecast.",
+      "input_sha256": "6ab61d69d36b95ed45a7229a43b941b21d4ced31e34c9a879aeadcf0e5b7e556"
+    }
+  }
+}

@@ -27,7 +27,7 @@ Open `http://localhost:4173/`. Preview routing uses the configured production ba
 ## Update a video
 
 1. Add or update the single catalog entry using its exact YouTube ID. Verify the title, summary, upload time, channel, duration, and view-count date against the original upload.
-2. Add the existing thumbnail optimized as `assets/thumbs/ID-320.webp` and `ID-640.webp` at 16:9. Keep the two variants small; do not reuse the former large background photos as card thumbnails.
+2. Add the existing thumbnail optimized as `assets/thumbs/ID-320.webp` and `ID-640.webp` at 16:9. Keep the two variants small; do not reuse the former large background photos as card thumbnails. For a replacement that must retire a previously cached image, use a matching versioned pair such as `ID-r1-320.webp` and `ID-r1-640.webp`, update the catalog path, and record its credit and evidence in `data/asset-rights.json`. See `docs/asset-rights.md`.
 3. Build, validate, review, then publish the generated changes together.
 
 `clip` means running time up to three minutes; the site does not infer YouTube's Shorts classification from duration alone.

@@ -3,6 +3,10 @@ from datetime import date, datetime
 import re
 
 
+def thumbnail_path(video, width):
+    return video['thumbnail'].removesuffix('-640.webp') + f'-{width}.webp'
+
+
 def validate_catalog(catalog):
     date.fromisoformat(catalog['updatedAt'])
     videos = catalog.get('videos')
@@ -35,6 +39,6 @@ def validate_catalog(catalog):
         published = datetime.fromisoformat(video['uploadDate'].replace('Z', '+00:00'))
         if published.tzinfo is None:
             raise ValueError(identifier + ': publication timestamp needs a timezone')
-        if video['thumbnail'] != f'assets/thumbs/{identifier}-640.webp':
+        if not re.fullmatch(rf'assets/thumbs/{re.escape(identifier)}(?:-r[1-9][0-9]*)?-640\.webp', video['thumbnail']):
             raise ValueError(identifier + ': thumbnail does not match video ID')
     return seen

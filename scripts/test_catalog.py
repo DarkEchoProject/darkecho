@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import unittest
 from unittest.mock import Mock, patch
-from catalog import validate_catalog
+from catalog import thumbnail_path, validate_catalog
 from serve import Handler
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +33,13 @@ class CatalogTests(unittest.TestCase):
     def test_negative_views(self): self.reject('views', -1)
     def test_missing_timezone(self): self.reject('uploadDate', '2026-11-22T10:00:00')
     def test_wrong_image_identity(self): self.reject('thumbnail', 'assets/thumbs/another-640.webp')
+    def test_versioned_thumbnail_uses_the_same_stem_at_both_sizes(self):
+        video = self.catalog['videos'][0]
+        identifier = video['id']
+        video['thumbnail'] = f'assets/thumbs/{identifier}-r1-640.webp'
+        self.assertIn(identifier, validate_catalog(self.catalog))
+        self.assertEqual(thumbnail_path(video, 320), f'assets/thumbs/{identifier}-r1-320.webp')
+
     def test_empty_summary(self): self.reject('summary', '  ')
     def test_unknown_channel(self): self.reject('channel', 'unknown')
 
