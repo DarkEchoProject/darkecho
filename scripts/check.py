@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote,parse_qs
 from collections import Counter
 import base64,hashlib,json,re,xml.etree.ElementTree as ET
-from catalog import validate_catalog
+from catalog import thumbnail_path, validate_catalog
 from build_text import asset_version
 from social_cards import png_size
 
@@ -107,7 +107,7 @@ require(len(docs)==len(manifest),'Duplicate generated page paths')
 for id,v in videos.items():
  require(re.fullmatch('[A-Za-z0-9_-]{11}',id) is not None,'Invalid video ID')
  require(v['format']==('clip' if v['seconds']<=180 else 'video'),f'Wrong length category {id}')
- for width in [320,640]:require((ROOT/f'assets/thumbs/{id}-{width}.webp').is_file(),f'Missing optimized thumbnail {id} {width}')
+ for width in [320,640]:require((ROOT/thumbnail_path(v,width)).is_file(),f'Missing optimized thumbnail {id} {width}')
  require(('watch/'+id+'.html') in docs,f'Missing watch page {id}')
  expectedindex=v['channel']!='nasser'
  require(next(x for x in manifest if x['path']=='watch/'+id+'.html')['index']==expectedindex,f'Legacy watch page index policy {id}')
