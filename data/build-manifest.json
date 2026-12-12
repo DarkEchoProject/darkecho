@@ -610,7 +610,12 @@
     {
       "path": "privacy.html",
       "index": true,
-      "modified": "2026-11-25"
+      "modified": "2026-12-12"
+    },
+    {
+      "path": "ar/privacy.html",
+      "index": true,
+      "modified": "2026-12-12"
     },
     {
       "path": "404.html",

@@ -16,7 +16,7 @@
   window.darkEchoTrack=(name,properties={})=>{if(decision==='yes'&&loaded&&typeof window.gtag==='function')window.gtag('event',name,properties);};
   const panel=document.createElement('section');panel.id='de-consent-panel';panel.className='de-consent-panel';panel.setAttribute('aria-label',arabic?'خيارات خصوصية الإحصاءات':'Analytics privacy choices');panel.hidden=decision!==null;
   const paragraph=document.createElement('p');paragraph.append(arabic?'هل تسمح بإحصاءات Google Analytics الاختيارية لفهم الزيارات؟ يمكنك رفضها ومتابعة التصفح. ':'May we use optional Google Analytics to understand visits? You can reject analytics and browse normally. ');
-  const privacy=document.createElement('a');privacy.href=base+'privacy.html';privacy.textContent=arabic?'سياسة الخصوصية بالإنجليزية':'Privacy policy';paragraph.append(privacy);
+  const privacy=document.createElement('a');privacy.href=base+(arabic?'ar/privacy.html':'privacy.html');privacy.textContent=arabic?'سياسة الخصوصية':'Privacy policy';paragraph.append(privacy);
   const actions=document.createElement('div');actions.className='de-consent-actions';
   for(const[value,label]of[['no',arabic?'رفض الإحصاءات':'Reject analytics'],['yes',arabic?'السماح بالإحصاءات':'Allow analytics']]){const button=document.createElement('button');button.type='button';button.dataset.choice=value;button.textContent=label;actions.append(button);}
   panel.append(paragraph,actions);document.body.appendChild(panel);
