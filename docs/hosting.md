@@ -10,7 +10,7 @@ The generator writes crawler rules and the configured sitemap URL to `robots.txt
 
 Pages include a Content Security Policy through a supported HTML meta tag, without inline executable JavaScript or inline style attributes. JSON-LD has a matching content hash in the policy. The referrer policy is also set through HTML metadata and on video frames. YouTube uses the privacy-enhanced host, and homepage/archive players load on request.
 
-GitHub Pages controls HTTP response headers. A meta policy cannot supply `frame-ancestors`, `X-Content-Type-Options`, or an HTTP `Permissions-Policy`. Those require host-level configuration or a suitable proxy. They have not been represented as repaired by adding unsupported meta tags. Existing HTTPS and HSTS remain provided by the host.
+GitHub Pages controls HTTP response headers. A meta policy cannot supply `frame-ancestors`, `X-Content-Type-Options`, or an HTTP `Permissions-Policy`. Those require host-level configuration or a suitable proxy. They have not been represented as repaired by adding unsupported meta tags. The custom domain served HTTPS and redirected HTTP to HTTPS in the December 11, 2026 validation. The sampled HTTPS home-page response did not include Strict-Transport-Security (HSTS), an HTTP Content-Security-Policy or Referrer-Policy, X-Frame-Options, X-Content-Type-Options, or Permissions-Policy. The HTML meta policies described above are part of the generated page.
 
 ## Privacy and measurement
 

@@ -1,0 +1,9 @@
+# Site build inputs and generated text. Leave media bytes untouched.
+/assets/*.css text eol=lf
+/assets/*.js text eol=lf
+/scripts/*.py text eol=lf
+*.html text eol=lf
+/data/build-manifest.json text eol=lf
+/data/social-cards.json text eol=lf
+/robots.txt text eol=lf
+/sitemap.xml text eol=lf
