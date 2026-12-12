@@ -1,0 +1,9 @@
+{
+  "reviews": null,
+  "placements": {
+    "AD-01": {"enabled": false},
+    "AD-02": {"enabled": false},
+    "AD-03": {"enabled": false},
+    "AD-04": {"enabled": false}
+  }
+}

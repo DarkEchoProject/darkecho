@@ -44,8 +44,9 @@ WORDS = {
 
 
 class Growth:
-    def __init__(self, builder):
+    def __init__(self, builder, placements):
         self.b = builder
+        self.placements = placements
         self.root = builder.ROOT
         self.guides = json.loads((self.root / 'data/guides.json').read_text(encoding='utf-8'))
         self.arabic = json.loads((self.root / 'data/mysteries-ar.json').read_text(encoding='utf-8'))
@@ -234,17 +235,25 @@ class Growth:
         for guide in self.guides:
             path = 'guides/' + guide['slug'] + '.html'
             words = sum(len(p.split()) for s in guide['sections'] for p in s['paragraphs'])
+            top = self.placements.render('AD-01', path, b.link)
+            middle = (self.placements.render('AD-02', path, b.link)
+                      if words >= 400 and len(guide['sections']) >= 4 else '')
+            end = self.placements.render('AD-03', path, b.link)
             body = f'<article class="reading-layout"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{b.link()}">Home</a><span aria-hidden="true">/</span><a href="{b.link("guides.html")}">Field guides</a></nav><header><p class="eyebrow">{b.e(guide["category"])}</p><h1 class="article-title">{b.e(guide["title"])}</h1><p class="article-deck">{b.e(guide["deck"])}</p><p class="article-meta"><span>By Dark Echo Editorial</span><span>Published {self.time(guide["published"])}</span><span>About {max(1,ceil(words/200))} min read</span></p>{b.share_tools(path,guide["title"])}</header><aside class="case-verdict"><h2>The short answer</h2><p>{b.e(guide["answer"])}</p></aside><nav class="story-contents" aria-label="Guide contents"><h2>In this guide</h2><ol>'
             body += ''.join(f'<li><a href="#{b.e(s["id"])}">{b.e(s["title"])}</a></li>' for s in guide['sections']) + '</ol></nav><div class="prose">'
-            for section in guide['sections']:
+            for number, section in enumerate(guide['sections'], 1):
                 body += f'<section id="{b.e(section["id"])}"><h2>{b.e(section["title"])}</h2>' + ''.join('<p>'+b.e(p)+'</p>' for p in section['paragraphs'])
                 if section.get('sources'):
                     body += '<p class="case-citations">Sources: ' + self.citations(guide,section['sources']) + '</p>'
                 body += '</section>'
+                if number == len(guide['sections']) // 2:
+                    body += middle
             body += f'</div><aside class="practice-box"><h2>Try this on your next video</h2><p>{b.e(guide["practice"])}</p></aside>' + self.source_list(guide)
-            body += '<section class="related-box"><h2>Put it into practice</h2><ul>' + ''.join(f'<li><a href="{b.link(self.path(case))}">{b.e(case["title"])}</a></li>' for case in b.MYSTERIES if case['slug'] in guide['related']) + f'<li><a href="{b.link("quiz.html")}">Take the five-question evidence quiz</a></li></ul></section></article>'
+            body += '<section class="related-box"><h2>Put it into practice</h2><ul>' + ''.join(f'<li><a href="{b.link(self.path(case))}">{b.e(case["title"])}</a></li>' for case in b.MYSTERIES if case['slug'] in guide['related']) + f'<li><a href="{b.link("quiz.html")}">Take the five-question evidence quiz</a></li></ul></section>' + end + '</article>'
             schema = {'@context':'https://schema.org','@type':'Article','headline':guide['title'],'description':guide['deck'],'url':b.canonical(path),'mainEntityOfPage':b.canonical(path),'articleSection':'Internet horror field guide','inLanguage':'en','datePublished':guide['published'],'dateModified':guide['updated'],'wordCount':words,'image':b.BASE+b.SOCIAL[path],'citation':[s['url'] for s in guide['sources']],'author':{'@type':'Organization','name':'Dark Echo Editorial','url':b.canonical('about.html')},'publisher':{'@type':'Organization','name':'Dark Echo','url':b.BASE}}
-            b.write_page(path,guide['title']+' | Dark Echo',guide['deck'],body,active='guides',schema=schema,article=True,modified=guide['updated'])
+            b.write_page(path,guide['title']+' | Dark Echo',guide['deck'],body,active='guides',schema=schema,article=True,modified=guide['updated'],
+                         styles=('assets/ad-placements.css',) if top or middle or end else (),
+                         after_navigation=top)
 
     def render_ar_home(self):
         b = self.b

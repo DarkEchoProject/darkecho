@@ -6,6 +6,7 @@ from math import ceil
 from urllib.parse import urlsplit,quote
 import base64,hashlib,html,json,re,sys
 from growth import Growth
+from ad_placements import AdPlacements
 from social_cards import build_cards
 from catalog import thumbnail_path, validate_catalog
 from build_text import asset_version, write_generated_text
@@ -93,7 +94,7 @@ def footer(lang='en'):
 def player():
  return f'''<dialog class="video-dialog" id="video-player" aria-labelledby="player-title"><div class="dialog-bar"><h2 id="player-title">Video player</h2><button class="dialog-close" type="button" aria-label="Close video player" autofocus>{CLOSE}<span>Close</span></button></div><div class="dialog-frame"></div><div class="dialog-footer"><a data-player-details href="{link('more-videos.html')}">Open watch page</a><a data-player-youtube href="{CHANNEL}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></dialog>'''
 
-def write_page(path,title,description,body,*,active='',schema=None,social=None,index=True,article=False,legacy=False,modified=None,lang='en',alternates=None,scripts=()):
+def write_page(path,title,description,body,*,active='',schema=None,social=None,index=True,article=False,legacy=False,modified=None,lang='en',alternates=None,scripts=(),styles=(),after_navigation=''):
  schema=schema or {'@context':'https://schema.org','@type':'WebPage','name':title,'url':canonical(path),'inLanguage':lang}
  raw=json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
  json_hash=base64.b64encode(hashlib.sha256(raw.encode()).digest()).decode()
@@ -101,13 +102,14 @@ def write_page(path,title,description,body,*,active='',schema=None,social=None,i
  social=social or SOCIAL.get(path) or 'assets/brand/atmosphere.webp'
  alternate_head=''.join(f'<link rel="alternate" hreflang="{code}" href="{canonical(target)}">' for code,target in (alternates or {}).items())
  if alternates:alternate_head+=f'<link rel="alternate" hreflang="x-default" href="{canonical(alternates["en"])}">'
+ extra_styles=''.join(f'<link rel="stylesheet" href="{asset(style)}">' for style in styles)
  extra_scripts=''.join(f'<script defer src="{asset(script)}"></script>' for script in scripts)
  dimensions='<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png">' if social.startswith('assets/social/') else ''
  counterpart=(alternates or {}).get('en' if lang=='ar' else 'ar')
  direction='rtl' if lang=='ar' else 'ltr'
  text=f'''<!DOCTYPE html>
-<html lang="{lang}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{e(policy)}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="site-base" content="{PREFIX}"><meta name="theme-color" content="#09090c"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="robots" content="{'index, follow, max-image-preview:large, max-video-preview:-1' if index else 'noindex, follow'}"><link rel="canonical" href="{canonical(path)}">{alternate_head}<meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:locale" content="{'ar_AR' if lang=='ar' else 'en_US'}"><meta property="og:site_name" content="Dark Echo"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{canonical(path)}"><meta property="og:image" content="{BASE+social}">{dimensions}<meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}"><meta name="twitter:image" content="{BASE+social}"><link rel="icon" type="image/png" sizes="48x48" href="{link('assets/brand/icon-48.png')}"><link rel="apple-touch-icon" sizes="180x180" href="{link('assets/brand/icon-180.png')}"><link rel="stylesheet" href="{asset('assets/site.css')}"><link rel="stylesheet" href="{asset('assets/growth.css')}"><script defer src="{asset('assets/consent.js')}"></script><script defer src="{asset('assets/catalog-tools.js')}"></script><script defer src="{asset('assets/site.js')}"></script>{extra_scripts}<script type="application/ld+json">{raw}</script></head>
-<body{' class="legacy"' if legacy else ''}>{header(active,lang,counterpart)}<main id="main-content" tabindex="-1">{body}</main>{footer(lang)}{player()}</body></html>
+<html lang="{lang}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{e(policy)}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="site-base" content="{PREFIX}"><meta name="theme-color" content="#09090c"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="robots" content="{'index, follow, max-image-preview:large, max-video-preview:-1' if index else 'noindex, follow'}"><link rel="canonical" href="{canonical(path)}">{alternate_head}<meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:locale" content="{'ar_AR' if lang=='ar' else 'en_US'}"><meta property="og:site_name" content="Dark Echo"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{canonical(path)}"><meta property="og:image" content="{BASE+social}">{dimensions}<meta property="og:image:alt" content="{e(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}"><meta name="twitter:image" content="{BASE+social}"><link rel="icon" type="image/png" sizes="48x48" href="{link('assets/brand/icon-48.png')}"><link rel="apple-touch-icon" sizes="180x180" href="{link('assets/brand/icon-180.png')}"><link rel="stylesheet" href="{asset('assets/site.css')}"><link rel="stylesheet" href="{asset('assets/growth.css')}">{extra_styles}<script defer src="{asset('assets/consent.js')}"></script><script defer src="{asset('assets/catalog-tools.js')}"></script><script defer src="{asset('assets/site.js')}"></script>{extra_scripts}<script type="application/ld+json">{raw}</script></head>
+<body{' class="legacy"' if legacy else ''}>{header(active,lang,counterpart)}{after_navigation}<main id="main-content" tabindex="-1">{body}</main>{footer(lang)}{player()}</body></html>
 '''
  dest=ROOT/path;unchanged=dest.is_file() and dest.read_text(encoding='utf-8')==text
  page_modified=modified or (PREVIOUS_MODIFIED.get(path,TODAY) if unchanged else TODAY)
@@ -345,9 +347,10 @@ def sitemap():
  write_generated_text(ROOT/'robots.txt',('' if PREFIX=='/' else '# Project-path copy. Host robots rules must be served from /robots.txt.\n')+'User-agent: *\nAllow: /\n\nSitemap: '+BASE+'sitemap.xml\n')
  write_generated_text(ROOT/'data/build-manifest.json',json.dumps({'version':SITE['revision'],'catalogUpdated':UPDATED,'generated':GENERATED},indent=2)+'\n')
 
-def main():
+def main(*,ad_preview=False):
  global SOCIAL,GROWTH
- GROWTH=Growth(sys.modules[__name__]);GROWTH.validate()
+ placements=AdPlacements(ROOT,preview=ad_preview)
+ GROWTH=Growth(sys.modules[__name__],placements);GROWTH.validate()
  SOCIAL=build_cards(ROOT,GROWTH.card_items())
  GENERATED.clear()
  PREVIOUS_MODIFIED.clear()

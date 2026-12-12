@@ -1,0 +1,13 @@
+.ad-placement {
+  box-sizing: border-box;
+  width: min(100%, 640px);
+  margin: 2rem auto;
+  padding: 0.75rem;
+  border: 1px solid #614451;
+  border-radius: 0.5rem;
+}
+.ad-placement--after-nav { width: min(calc(100% - 36px), 640px); }
+.ad-placement-label { display: block; margin-bottom: 0.5rem; font-size: 0.875rem; }
+.ad-placement a, .ad-placement img { display: block; }
+.ad-placement img { width: 100%; height: auto; }
+.ad-placement-placeholder { display: block; aspect-ratio: 16 / 5; background: #261b23; }
