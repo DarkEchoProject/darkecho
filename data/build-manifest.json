@@ -656,6 +656,16 @@
       "path": "ar/quiz.html",
       "index": true,
       "modified": "2026-11-25"
+    },
+    {
+      "path": "features/moon-horizon-frame-check.html",
+      "index": true,
+      "modified": "2026-12-13"
+    },
+    {
+      "path": "features/index.html",
+      "index": true,
+      "modified": "2026-12-05"
     }
   ]
 }
