@@ -76,8 +76,9 @@ for item in manifest:
    v=videos.get(a['data-save-video'])
    require(v is not None and a.get('data-save-title')==v['title'],f'{path}: saved-video identity mismatch')
    require('hidden' in a and a.get('aria-pressed')=='false',f'{path}: save control must be progressively enhanced')
-  if 'data-copy-link' in a:require(a['data-copy-link']==expected and 'hidden' in a,f'{path}: incorrect copy link or no-JS control')
-  if 'data-consent-manage' in a or 'menu-toggle' in a.get('class','').split():require('hidden' in a,f'{path}: inert no-JS control')
+  if 'data-copy-link' in a:require(a['data-copy-link']==expected and a.get('popovertarget')=='share-link' and 'share-link' in doc.ids,f'{path}: incorrect copy link or no-JS control')
+  if 'menu-toggle' in a.get('class','').split():require(a.get('popovertarget')=='site-nav' and 'site-nav' in doc.ids,f'{path}: native menu target required')
+  if 'data-consent-manage' in a:require('hidden' in a,f'{path}: inert no-JS control')
   if tag=='a' and 'data-video-id' in a:
    card_count+=1;id=a['data-video-id'];v=videos.get(id)
    require(v is not None,f'{path}: unknown video ID {id}')

@@ -3,24 +3,20 @@
   'use strict';
   const catalog=window.DarkEchoCatalog;
   const arabic=document.documentElement.lang==='ar';
-  document.documentElement.classList.add('js');
-  const menuButton=document.querySelector('.menu-toggle'),menu=document.getElementById('site-nav'),more=document.querySelector('.nav-more');
-  if(menuButton)menuButton.hidden=false;
-  function closeMenu(restore=false){
-    if(!menuButton||!menu)return;
-    menu.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');
-    if(more)more.open=false;if(restore)menuButton.focus();
-  }
-  menuButton?.addEventListener('click',()=>{
-    const open=menuButton.getAttribute('aria-expanded')!=='true';
-    menuButton.setAttribute('aria-expanded',String(open));menu?.classList.toggle('is-open',open);
+  const menu=document.getElementById('site-nav'),more=document.querySelector('.nav-more');
+  const desktop=matchMedia('(width > 900px)');
+  desktop.addEventListener('change',event=>{
+    if(event.matches&&typeof menu?.hidePopover==='function')menu.hidePopover();
   });
-  menu?.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu();});
-  document.addEventListener('click',event=>{if(!event.target.closest('.header-inner'))closeMenu();});
+  document.addEventListener('click',event=>{
+    if(more?.open&&!event.target.closest('.nav-more'))more.open=false;
+  });
   document.addEventListener('keydown',event=>{
-    if(event.key!=='Escape')return;
-    if(menuButton?.getAttribute('aria-expanded')==='true')closeMenu(true);
-    else if(more?.open){more.open=false;more.querySelector('summary').focus();}
+    if(event.key==='Escape'&&more?.open){
+      event.preventDefault();
+      more.open=false;
+      more.querySelector('summary').focus();
+    }
   });
 
   const status=document.createElement('p');status.className='site-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.hidden=true;document.body.append(status);
@@ -80,32 +76,43 @@
   });
   syncSaved();
 
+  function showShareLink(button){
+    const panel=button.closest('[data-share]').querySelector('.copy-fallback');
+    if(typeof panel.showPopover==='function'){
+      if(!panel.matches(':popover-open'))panel.showPopover();
+    }else panel.dataset.open='';
+    const field=panel.querySelector('input');
+    field.focus();
+    field.select();
+  }
+  // Older engines retain the existing script-enhanced sharing controls.
+  if(typeof HTMLElement.prototype.showPopover!=='function'){
+    document.querySelectorAll('[data-share]').forEach(group=>{group.dataset.shareReady='';});
+  }
   for(const button of document.querySelectorAll('[data-copy-link]')){
-    button.hidden=false;
-    button.addEventListener('click',async()=>{
-      try{
-        if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
-        await navigator.clipboard.writeText(button.dataset.copyLink);announce(arabic?'نُسخ رابط الصفحة.':'Page link copied.');
-      }catch(_){
-        const fallback=button.closest('[data-share]').querySelector('.copy-fallback');fallback.hidden=false;
-        const input=fallback.querySelector('input');input.focus();input.select();announce(arabic?'حدّد رابط الصفحة الظاهر أدناه وانسخه.':'Select and copy the page link shown below.');
+    button.addEventListener('click',async event=>{
+      if(!navigator.clipboard?.writeText){
+        if(typeof button.popoverTargetElement==='undefined')showShareLink(button);
+        return;
       }
+      event.preventDefault();
+      try{
+        await navigator.clipboard.writeText(button.dataset.copyLink);
+        announce(arabic?'نُسخ رابط الصفحة.':'Page link copied.');
+      }catch(_){showShareLink(button);}
     });
   }
-
   for(const button of document.querySelectorAll('[data-native-share]')){
-    if(typeof navigator.share!=='function')continue;
-    button.hidden=false;
-    button.addEventListener('click',async()=>{
+    button.addEventListener('click',async event=>{
+      if(typeof navigator.share!=='function'){
+        if(typeof button.popoverTargetElement==='undefined')showShareLink(button);
+        return;
+      }
       const url=document.querySelector('link[rel=canonical]')?.href;
       if(!url)return;
+      event.preventDefault();
       try{await navigator.share({title:document.title,url});}
-      catch(error){
-        if(error.name==='AbortError')return;
-        const fallback=button.closest('[data-share]').querySelector('.copy-fallback');fallback.hidden=false;
-        const field=fallback.querySelector('input');field.focus();field.select();
-        announce(arabic?'حدّد الرابط وانسخه للمشاركة.':'Select and copy the link to share it.');
-      }
+      catch(error){if(error.name!=='AbortError')showShareLink(button);}
     });
   }
 
