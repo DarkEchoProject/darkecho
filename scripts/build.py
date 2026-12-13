@@ -185,6 +185,8 @@ def home():
  horror=[v for v in VIDEOS if v['channel']=='darkecho'];latest=sorted(horror,key=lambda v:v['uploadDate'],reverse=True);popular=sorted(horror,key=lambda v:v['views'],reverse=True);featured=latest[0]
  body=f'''<section class="hero" id="featured"><div class="container hero-grid"><div><p class="eyebrow">Dark Echo · Horror stories & films</p><h1>Stay for the <em>last frame.</em></h1><p class="hero-description">An elevator stops at the wrong floor. A window stays lit all night. Read complete original horror stories, or explore our collection of unsettling short films.</p><div class="actions"><a class="button button-primary" href="#read-after-dark">Find your next story</a><a class="button" href="#latest">Explore the videos</a></div><p class="fine-print">Fictional scares. Real curiosity.</p></div><article class="hero-feature" id="big-feature">{quick_link(featured,eager=True)}<div class="feature-caption"><span class="label">Featured from the collection</span><h2><a href="{link('watch/'+featured['id']+'.html')}">{e(featured['title'])}</a></h2><p class="fine-print">{e(featured['summary'])}</p></div></article></div></section>'''
  body+='<section class="section" id="read-after-dark"><div class="container"><div class="section-heading"><div><h2>Read after dark</h2><p>Complete original stories. A few quiet minutes, one impossible detail.</p></div><a href="'+link('blog.html')+'">All stories</a></div>'+story_cards('h3',limit=3)+'</div></section>'
+ import darkecho_web_pages
+ body+=darkecho_web_pages.teaser(sys.modules[__name__])
  body+=mystery_teaser()
  body+=GROWTH.teaser()
  body+=section('latest','Latest in the collection','Newest additions by original video publication date. Clips and longer videos are labelled by duration.',latest[:6],link('more-videos.html?channel=darkecho'))
@@ -349,6 +351,7 @@ def sitemap():
 
 def main(*,ad_preview=False):
  global SOCIAL,GROWTH
+ import darkecho_web_pages
  placements=AdPlacements(ROOT,preview=ad_preview)
  GROWTH=Growth(sys.modules[__name__],placements);GROWTH.validate()
  SOCIAL=build_cards(ROOT,GROWTH.card_items())
@@ -361,7 +364,7 @@ def main(*,ad_preview=False):
  for v in VIDEOS:
   if not re.fullmatch(r'[A-Za-z0-9_-]{11}',v['id']):raise ValueError('Invalid video ID')
   if not (ROOT/v['thumbnail']).exists():raise ValueError('Missing thumbnail: '+v['id'])
- validate_series();validate_mysteries();home();library_page();library_page(legacy=True);blog();article_pages();mystery_pages();watch_pages();series_pages();saved_page();information();GROWTH.render();sitemap()
+ validate_series();validate_mysteries();home();library_page();library_page(legacy=True);blog();article_pages();mystery_pages();watch_pages();series_pages();saved_page();information();GROWTH.render();darkecho_web_pages.render(sys.modules[__name__]);sitemap()
  print(f'Built {len(GENERATED)} pages; {len(VIDEOS)} videos; {sum(p["index"] for p in GENERATED)} sitemap URLs.')
 
 if __name__=='__main__':main()

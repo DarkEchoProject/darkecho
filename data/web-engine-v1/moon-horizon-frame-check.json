@@ -1,0 +1,82 @@
+{
+  "topic_key": "moon-horizon-frame-check",
+  "title": "Why Does the Moon Look So Big in Night Videos?",
+  "description": "Use a fixed-zoom frame check to separate the Moon illusion, lens framing, and real changes in the Moon’s apparent diameter.",
+  "category": "mystery",
+  "date": "2026-12-13",
+  "sections": [
+    {
+      "title": "The claim hidden in the frame",
+      "paragraphs": [
+        "A pale disk rises behind a row of dark buildings. The clip feels like evidence that the Moon grew as it approached the skyline. What the frame actually records is light from the Moon, the apparent size of foreground objects, and the framing chosen by the camera. Before treating the sight as an astronomical event, ask which of those things changed.",
+        "The Moon illusion is a familiar example of perception diverging from measurement. NASA describes a Moon that can look dramatically wider near the horizon to the eye even though photographs at fixed zoom show nearly the same horizontal width. The agency notes that the exact explanation for the perceptual effect remains unsettled."
+      ]
+    },
+    {
+      "title": "Measure across the disk",
+      "paragraphs": [
+        "Find two clear frames from the same sequence. On a fresh recording, keep the same lens, zoom, frame size, and crop. One frame should show the disk low in the sky and the other should show it higher up. In each, measure horizontally between the visible edges and divide the result by the frame width. Use the original files rather than screenshots taken from different players.",
+        "Measure the horizontal width because atmospheric refraction can flatten a low Moon vertically. If clouds or buildings hide either edge, mark that frame unmeasurable. A fixed-zoom pair with nearly equal normalized widths supports a framing or perception explanation for the dramatic appearance. It cannot establish the camera settings of a different clip."
+      ]
+    },
+    {
+      "title": "Separate magnification from evidence",
+      "paragraphs": [
+        "A telephoto shot can make the Moon and a distant building fill the image together. That can be a real photograph with striking proportions. A switched lens, a digital crop, or stabilization can also change frame scale between cuts. Look for an abrupt change in skyline spacing or a transition where the camera operator changed position.",
+        "For recordings made at different dates and places, the Moon’s apparent diameter can vary. The U.S. Naval Observatory publishes a location- and time-specific apparent diameter. Use that record when the capture time and observing location are independently supported. A large disk in a single unverified frame is too little evidence to identify a supermoon."
+      ]
+    },
+    {
+      "title": "Leave a verdict someone can repeat",
+      "paragraphs": [
+        "Keep three entries in your notes: where the clip came from, which frames you measured, and which settings or dates remain unknown. If a repost supplies neither the full frame nor any recording details, the strongest conclusion may be that the clip shows a large apparent disk relative to the skyline and gives no reliable measure of its angular size.",
+        "The orange horizon Moon is another separate observation. ESO explains that a low Moon is viewed through more atmosphere, which scatters more of the blue light. The color may be real even when the impression of unusual size comes from perception or framing. Record those two observations separately."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NASA Science — The Moon Illusion",
+      "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+    },
+    {
+      "label": "NASA Science — Photographing the Moon Illusion",
+      "url": "https://science.nasa.gov/resource/photographing-the-moon-illusion/"
+    },
+    {
+      "label": "U.S. Naval Observatory — Topocentric Configuration of Major Solar System Bodies",
+      "url": "https://aa.usno.navy.mil/data/ssconf"
+    },
+    {
+      "label": "European Southern Observatory — Moonrise",
+      "url": "https://www.eso.org/public/images/_DSC3183b-CC/"
+    }
+  ],
+  "slug": "moon-horizon-frame-check",
+  "images": [
+    {
+      "width": 1400,
+      "height": 933,
+      "alt": "A sequence of rising Moon disks shifts from reddish orange to a lighter color against a dark sky.",
+      "caption": "Moonrise sequence illustrating changes in color, not a measurement for this article. A. Ghizzi Panizza/ESO.",
+      "rights": {
+        "title": "File:Moonrise ( DSC3183b-CC).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Moonrise_(_DSC3183b-CC).jpg",
+        "creator": "A. Ghizzi Panizza/ESO",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "original_sha256": "0cc852f8624ee6e014a7d2522b6781b86c589b0a09820b6f0289c89019738d0e"
+      },
+      "sha256": "e0eb9f8d9549620e375f3ed5b0a67c47394b42339e333fb67c02f72d28c83274",
+      "path": "assets/features/moon-horizon-frame-check/image-1.webp"
+    }
+  ],
+  "audio": null,
+  "video": null,
+  "internal_links": [
+    {
+      "path": "guides/check-a-viral-video-source.html",
+      "label": "How to Check Where a Viral Video Came From"
+    }
+  ]
+}

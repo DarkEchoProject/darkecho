@@ -57,7 +57,8 @@ class PlacementTests(unittest.TestCase):
     def test_default_output_contains_no_placements_or_ad_resources(self):
         self.assertFalse(AdPlacements(ROOT).active)
         manifest = json.loads((ROOT / 'data/build-manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(manifest['generated']), 131)
+        # Editorial releases add pages; every generated page still needs this check.
+        self.assertGreaterEqual(len({page['path'] for page in manifest['generated']}), 131)
         for page in manifest['generated']:
             html = (ROOT / page['path']).read_text(encoding='utf-8')
             for token in ('data-placement=', 'ad-placements.css', 'adsbygoogle', 'googlesyndication.com'):
