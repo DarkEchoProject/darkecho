@@ -1,0 +1,80 @@
+{
+  "topic_key": "map-that-erased-the-streets",
+  "title": "The Map That Erased the Streets",
+  "description": "An original psychological horror story about a night archivist, a disappearing city, and the map that begins to erase her own memories.",
+  "category": "horror",
+  "date": "2026-12-22",
+  "sections": [
+    {
+      "title": "The last map",
+      "paragraphs": [
+        "Original fiction. The characters, city, archive and events in this story are invented.",
+        "Mara's shift at the municipal map archive ended at dawn. There were no visitors after closing, just a radiator that knocked at irregular intervals and the soft ticking of a wall clock. Her task was simple: inspect a set of old street maps before they were scanned into the city's records.",
+        "At the bottom of a drawer, under a sheet of brittle tracing paper, she found a map without a date. It looked familiar enough to be local, but the ink was almost black and the street names had been written in a cramped, careful hand. On the margin, somebody had pencilled a sentence: Keep a record of what you remember.",
+        "Mara smiled and set the map under her desk lamp. The familiar route home crossed its eastern edge. She could picture the bakery, the corner where rain always collected, and the house where she and her brother used to wait for the school bus. She marked the archive with a red pin and went back to work."
+      ]
+    },
+    {
+      "title": "A street with no name",
+      "paragraphs": [
+        "Later, while reaching for her tea, she noticed that Wren Street was gone. Not crossed out, not faded. Where the narrow lane had joined the main road, the paper was clean and smooth. The buildings on either side had shifted to meet one another, as though no lane had ever separated them.",
+        "She opened the digital city register. No Wren Street. She checked an older directory. No entry. Mara messaged her colleague Daniel, who had bought lunch from a shop there that afternoon. His reply arrived a few minutes later: What street?",
+        "She wrote the name on a sticky note and pressed it to the lamp. The moment she looked back at her monitor, she could not remember why the note mattered. She read it aloud. A memory returned in fragments: wet cobblestones, a green shopfront, the smell of bread.",
+        "The map had not merely changed. Something was taking the world it described with it."
+      ]
+    },
+    {
+      "title": "The blank district",
+      "paragraphs": [
+        "Mara hurried to the archive's front windows. Across the road, a row of shuttered buildings stood in the fog. There should have been a narrow passage between the pharmacy and a brick wall. She remembered walking through it only hours earlier. Now the pharmacy met the wall with an unbroken line of mortar.",
+        "Back at her desk she began a list: the bakery, the passage, Wren Street. Underneath, she wrote her address and her brother's name. The pen trembled in her fingers as a new pale spot appeared on the map. One street label dissolved, then another, leaving islands of black ink surrounded by blank paper.",
+        "She tried to photograph the map. On the phone screen it looked like an ordinary street plan, perfectly intact. But when she looked down again, an entire block had disappeared. The red pin that marked the archive stood at the very edge of the white space.",
+        "She called her brother. His number was missing from her contacts. She remembered his laugh but could no longer recall the first letter of his name. The note on her desk told her: Tomas. She repeated it until her voice sounded like someone else's."
+      ]
+    },
+    {
+      "title": "Draw it back",
+      "paragraphs": [
+        "The next blank patch appeared beneath the little square where Mara had drawn her childhood home. She seized a pencil and traced the outlines of the street from memory. The paper resisted at first, then took the graphite. A crossroads returned, then a little line where the bakery stood. She felt a sudden rush of recognition so strong that she nearly cried.",
+        "For a moment, she thought she understood the instruction in the margin. Remember a place and the map will remember it too. But the restored road bent in the wrong direction. A name appeared that she had never heard before. A building grew out of the empty square, its outline drawn in a hand that was not hers.",
+        "Mara took her pencil off the paper. The line continued moving.",
+        "The wall clock stopped. In the silence, she became aware of a slow scraping sound from the other side of the archive door. Someone was writing on it. She watched letters form in the strip of light underneath: a street name, then a number. Her own house number. She put the list of memories in her pocket and ran for the stairs."
+      ]
+    },
+    {
+      "title": "A different dawn",
+      "paragraphs": [
+        "In the entrance hall the lights were on, but the security desk was empty. The glass doors opened onto a street filled with early morning light. Mara stepped outside and breathed the cold air. There were delivery vans, a woman walking a dog, the first distant sound of traffic. Nothing looked dangerous.",
+        "She found the corner where her bakery should have been. It was a bookshop now. She asked a passing man for directions to her address. He gave her a puzzled look and pointed toward a street sign a few steps away.",
+        "The sign carried a name she recognized immediately. Not the name of her street. Her own name, Mara. Beneath it was a smaller plaque that read: Established today.",
+        "She reached into her pocket. The list was still there, but all the memories had vanished from it except for one line, written in a handwriting identical to hers: Keep a record of what you remember.",
+        "In the archive, under the desk lamp, the old map was almost complete. A small empty rectangle remained where the archivist's desk had been."
+      ]
+    },
+    {
+      "title": "About this story",
+      "paragraphs": [
+        "The Map That Erased the Streets is a fictional psychological horror story created for Dark Echo. Its unsettling premise plays with the fear of losing familiar places and memories, rather than with graphic violence. The city, people and supernatural events are not historical claims or documented occurrences. Any accompanying photograph is illustrative, not evidence of the story."
+      ]
+    }
+  ],
+  "sources": [],
+  "slug": "map-that-erased-the-streets-20261222",
+  "images": [],
+  "audio": null,
+  "video": null,
+  "internal_links": [
+    {
+      "path": "stories/the-room-that-kept-the-rain.html",
+      "label": "The Room That Kept the Rain"
+    },
+    {
+      "path": "stories/the-window-that-stayed-lit.html",
+      "label": "The Window That Stayed Lit"
+    },
+    {
+      "path": "features/index.html",
+      "label": "Features"
+    }
+  ]
+}
